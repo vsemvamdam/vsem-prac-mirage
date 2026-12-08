@@ -1,0 +1,355 @@
+<!-- dmx encoding keyvalues2 4 format vmap 40 -->
+"CMapRootElement"
+{
+	"id" "elementid" "88e6bef0-98a8-4b1a-9f59-d329d5bc2fa3"
+	"isprefab" "bool" "0"
+	"editorbuild" "int" "10975"
+	"editorversion" "int" "400"
+	"itemFile" "string" ""
+	"defaultcamera" "CStoredCamera"
+	{
+		"id" "elementid" "bb89ec39-32df-431e-82e5-cb1ae608386d"
+		"position" "vector3" "0 -1000 1000"
+		"lookat" "vector3" "-0.0000000309 -999.2929077148 999.2929077148"
+	}
+
+	"3dcameras" "CStoredCameras"
+	{
+		"id" "elementid" "27f13bf9-9efd-4701-a697-9bdb054f31e0"
+		"activecamera" "int" "-1"
+		"cameras" "element_array" 
+		[
+		]
+	}
+
+	"world" "CMapWorld"
+	{
+		"id" "elementid" "277d491f-e6e7-480c-bbe1-8cd0d2fc84b8"
+		"nodeID" "int" "1"
+		"referenceID" "uint64" "0x0"
+		"children" "element_array" 
+		[
+			"CMapEntity"
+			{
+				"id" "elementid" "13979048-429d-4350-965c-99f3ef2c5075"
+				"nodeID" "int" "3"
+				"referenceID" "uint64" "0xf5c8ac24bb2748fe"
+				"children" "element_array" 
+				[
+				]
+				"variableTargetKeys" "string_array" 
+				[
+				]
+				"variableNames" "string_array" 
+				[
+				]
+				"relayPlugData" "DmePlugList"
+				{
+					"id" "elementid" "3f963437-e270-4fae-ac55-47930b7cfad1"
+					"names" "string_array" 
+					[
+					]
+					"dataTypes" "int_array" 
+					[
+					]
+					"plugTypes" "int_array" 
+					[
+					]
+					"descriptions" "string_array" 
+					[
+					]
+				}
+
+				"connectionsData" "element_array" 
+				[
+				]
+				"entity_properties" "EditGameClassProps"
+				{
+					"id" "elementid" "75351688-5e72-460c-b23f-be0258c8bf36"
+					"classname" "string" "point_script"
+					"targetname" "string" "vsem_prac"
+					"cs_script" "string" "scripts/vsem_prac.vjs"
+				}
+
+				"hitNormal" "vector3" "0 0 1"
+				"isProceduralEntity" "bool" "0"
+				"origin" "vector3" "-64 -512 352"
+				"angles" "qangle" "0 0 0"
+				"scales" "vector3" "1 1 1"
+				"transformLocked" "bool" "0"
+				"transformPin" "DmElement"
+				{
+					"id" "elementid" "92d264cf-acf7-41f7-8265-0dc099061740"
+					"name" "string" "transformPin"
+					"referenceName" "string" ""
+					"targetReferenceID" "uint64" "0x0"
+					"offsetOrigin" "vector3" "0 0 0"
+					"offsetAngles" "qangle" "0 0 0"
+					"pinAngles" "bool" "1"
+					"twoWay" "bool" "0"
+				}
+
+				"force_hidden" "bool" "0"
+				"editorOnly" "bool" "0"
+				"customVisGroup" "string" ""
+				"randomSeed" "int" "296533601"
+			},
+			"CMapEntity"
+			{
+				"id" "elementid" "2dcd172d-8987-452a-a9ff-66bf674df8f9"
+				"nodeID" "int" "4"
+				"referenceID" "uint64" "0x1525868456f8bcfb"
+				"children" "element_array" 
+				[
+				]
+				"variableTargetKeys" "string_array" 
+				[
+				]
+				"variableNames" "string_array" 
+				[
+				]
+				"relayPlugData" "DmePlugList"
+				{
+					"id" "elementid" "5a5f8cc5-be16-44fd-ba48-c9a244cdb94f"
+					"names" "string_array" 
+					[
+					]
+					"dataTypes" "int_array" 
+					[
+					]
+					"plugTypes" "int_array" 
+					[
+					]
+					"descriptions" "string_array" 
+					[
+					]
+				}
+
+				"connectionsData" "element_array" 
+				[
+				]
+				"entity_properties" "EditGameClassProps"
+				{
+					"id" "elementid" "57bdd06b-6a1a-41a3-91aa-157c12ca0feb"
+					"classname" "string" "custom_hud_layout"
+					"targetname" "string" "vsem_hud"
+					"layout" "string" "panorama/layout/custom_game/vsem_prac.vxml"
+					"observable" "string" ""
+				}
+
+				"hitNormal" "vector3" "0 0 1"
+				"isProceduralEntity" "bool" "0"
+				"origin" "vector3" "-192 -576 352"
+				"angles" "qangle" "0 0 0"
+				"scales" "vector3" "1 1 1"
+				"transformLocked" "bool" "0"
+				"transformPin" "DmElement"
+				{
+					"id" "elementid" "f4cbcf08-2a2f-4bbd-88ab-cea87e55558e"
+					"name" "string" "transformPin"
+					"referenceName" "string" ""
+					"targetReferenceID" "uint64" "0x0"
+					"offsetOrigin" "vector3" "0 0 0"
+					"offsetAngles" "qangle" "0 0 0"
+					"pinAngles" "bool" "1"
+					"twoWay" "bool" "0"
+				}
+
+				"force_hidden" "bool" "0"
+				"editorOnly" "bool" "0"
+				"customVisGroup" "string" ""
+				"randomSeed" "int" "314210010"
+			}
+		]
+		"variableTargetKeys" "string_array" 
+		[
+		]
+		"variableNames" "string_array" 
+		[
+		]
+		"relayPlugData" "DmePlugList"
+		{
+			"id" "elementid" "8f37ec82-bb21-41de-9e52-9f1ac0ae70dc"
+			"names" "string_array" 
+			[
+			]
+			"dataTypes" "int_array" 
+			[
+			]
+			"plugTypes" "int_array" 
+			[
+			]
+			"descriptions" "string_array" 
+			[
+			]
+		}
+
+		"connectionsData" "element_array" 
+		[
+		]
+		"entity_properties" "EditGameClassProps"
+		{
+			"id" "elementid" "c223aa28-2ffe-4167-b439-fc53f362b610"
+			"classname" "string" "worldspawn"
+			"targetname" "string" ""
+			"skyname" "string" "sky_day01_01"
+			"startdark" "string" "0"
+			"startcolor" "string" "0 0 0"
+			"pvstype" "string" "10"
+			"novis_min_draw_volume_size" "string" "0"
+			"novis_max_triangles_per_cluster" "string" "0"
+			"newunit" "string" "0"
+			"maxpropscreenwidth" "string" "-1"
+			"minpropscreenwidth" "string" "0"
+			"max_lightmap_resolution" "string" "0"
+			"lightmap_queries" "string" "1"
+			"steamaudio_reverb_rebake_option" "string" "0"
+			"steamaudio_reverb_generation_type" "string" "0"
+			"steamaudio_reverb_filter_volumes" "string" "1"
+			"steamaudio_reverb_filter_navmesh" "string" "0"
+			"steamaudio_reverb_grid_spacing" "string" "6"
+			"steamaudio_reverb_height_above_floor" "string" "1.5"
+			"steamaudio_reverb_rays" "string" "32768"
+			"steamaudio_reverb_bounces" "string" "32"
+			"steamaudio_reverb_ir_duration" "string" "1.0"
+			"steamaudio_reverb_ambisonic_order" "string" "1"
+			"steamaudio_reverb_clustering_enable" "string" "0"
+			"steamaudio_reverb_clustering_cubemap_resolution" "string" "16"
+			"steamaudio_reverb_clustering_depth_threshold" "string" "10.0"
+			"steamaudio_pathing_rebake_option" "string" "0"
+			"steamaudio_pathing_generation_type" "string" "0"
+			"steamaudio_pathing_filter_volumes" "string" "1"
+			"steamaudio_pathing_filter_navmesh" "string" "0"
+			"steamaudio_pathing_grid_spacing" "string" "6"
+			"steamaudio_pathing_height_above_floor" "string" "1.5"
+			"steamaudio_pathing_visibility_samples" "string" "1"
+			"steamaudio_pathing_visibility_radius" "string" "0.0"
+			"steamaudio_pathing_visibility_threshold" "string" "0.1"
+			"steamaudio_pathing_visibility_pathrange" "string" "100.0"
+			"steamaudio_customdata_rebake_option" "string" "0"
+			"steamaudio_customdata_generation_type" "string" "0"
+			"steamaudio_customdata_filter_volumes" "string" "1"
+			"steamaudio_customdata_filter_navmesh" "string" "0"
+			"steamaudio_customdata_grid_spacing" "string" "6"
+			"steamaudio_customdata_height_above_floor" "string" "1.5"
+			"steamaudio_customdata_bake_occlusion" "string" "0"
+			"steamaudio_customdata_bake_dimensions" "string" "0"
+			"steamaudio_customdata_bake_materials" "string" "0"
+			"steamaudio_customdata_occlusion_reflection" "string" "0"
+			"steamaudio_customdata_occlusion_reflection_rays" "string" "8192"
+			"steamaudio_customdata_occlusion_reflection_bounces" "string" "8"
+		}
+
+		"nextDecalID" "int" "0"
+		"fixupEntityNames" "bool" "1"
+		"mapUsageType" "string" "standard"
+		"origin" "vector3" "0 0 0"
+		"angles" "qangle" "0 0 0"
+		"scales" "vector3" "1 1 1"
+		"transformLocked" "bool" "0"
+		"transformPin" "DmElement"
+		{
+			"id" "elementid" "5fa7fb75-7112-488c-bbb6-296dd5ed2295"
+			"name" "string" "transformPin"
+			"referenceName" "string" ""
+			"targetReferenceID" "uint64" "0x0"
+			"offsetOrigin" "vector3" "0 0 0"
+			"offsetAngles" "qangle" "0 0 0"
+			"pinAngles" "bool" "1"
+			"twoWay" "bool" "0"
+		}
+
+		"force_hidden" "bool" "0"
+		"editorOnly" "bool" "0"
+		"customVisGroup" "string" ""
+		"randomSeed" "int" "1540671261"
+	}
+
+	"visbility" "CVisibilityMgr"
+	{
+		"id" "elementid" "69a6fd16-5ae6-430b-8220-ddf40639e048"
+		"nodeID" "int" "0"
+		"referenceID" "uint64" "0x0"
+		"children" "element_array" 
+		[
+		]
+		"variableTargetKeys" "string_array" 
+		[
+		]
+		"variableNames" "string_array" 
+		[
+		]
+		"nodes" "element_array" 
+		[
+		]
+		"hiddenFlags" "int_array" 
+		[
+		]
+		"origin" "vector3" "0 0 0"
+		"angles" "qangle" "0 0 0"
+		"scales" "vector3" "1 1 1"
+		"transformLocked" "bool" "0"
+		"transformPin" "DmElement"
+		{
+			"id" "elementid" "6e653ba3-3c2d-416b-8248-a3637d05b099"
+			"name" "string" "transformPin"
+			"referenceName" "string" ""
+			"targetReferenceID" "uint64" "0x0"
+			"offsetOrigin" "vector3" "0 0 0"
+			"offsetAngles" "qangle" "0 0 0"
+			"pinAngles" "bool" "1"
+			"twoWay" "bool" "0"
+		}
+
+		"force_hidden" "bool" "0"
+		"editorOnly" "bool" "0"
+		"customVisGroup" "string" ""
+		"randomSeed" "int" "1507108384"
+	}
+
+	"mapVariables" "CMapVariableSet"
+	{
+		"id" "elementid" "44b05a35-9500-42dc-a630-e374cfea7b46"
+		"variableNames" "string_array" 
+		[
+		]
+		"variableValues" "string_array" 
+		[
+		]
+		"variableTypeNames" "string_array" 
+		[
+		]
+		"variableTypeParameters" "string_array" 
+		[
+		]
+		"variableGroupNames" "string_array" 
+		[
+		]
+		"m_ChoiceGroups" "element_array" 
+		[
+		]
+		"variableAndChoiceOrder" "int_array" 
+		[
+		]
+	}
+
+	"rootSelectionSet" "CMapSelectionSet"
+	{
+		"id" "elementid" "8866339f-8372-4d56-bcb2-66d2e61e390e"
+		"children" "element_array" 
+		[
+		]
+		"selectionSetName" "string" ""
+		"selectionSetData" "element" ""
+	}
+
+	"m_ReferencedMeshSnapshots" "element_array" 
+	[
+	]
+	"m_bIsCordoning" "bool" "0"
+	"m_bCordonsVisible" "bool" "0"
+	"nodeInstanceData" "element_array" 
+	[
+	]
+}
+

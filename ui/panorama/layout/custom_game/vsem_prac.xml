@@ -1,0 +1,67 @@
+<root>
+	<styles>
+		<include src="file://{resources}/styles/custom_game/vsem_prac.css" />
+	</styles>
+	<Panel class="VsemRoot">
+		<Panel id="VsemMenu" class="VsemMenu Closed">
+      <Panel class="VsemMenuHeader">
+        <Label class="VsemBrand" text="VSEM" />
+        <Label class="VsemMenuTitle" text="{s:heading}" />
+        <Label class="VsemMenuSummary" text="{s:summary}" />
+      </Panel>
+      <Panel class="VsemMenuGrid">
+        <Button id="VsemPick0" class="VsemMenuRow">
+          <Label class="MenuPickLabel" text="{s:pick0}" />
+          <Label class="MenuPickDetail" text="{s:detail0}" />
+        </Button>
+        <Button id="VsemPick1" class="VsemMenuRow">
+          <Label class="MenuPickLabel" text="{s:pick1}" />
+          <Label class="MenuPickDetail" text="{s:detail1}" />
+        </Button>
+        <Button id="VsemPick2" class="VsemMenuRow">
+          <Label class="MenuPickLabel" text="{s:pick2}" />
+          <Label class="MenuPickDetail" text="{s:detail2}" />
+        </Button>
+        <Button id="VsemPick3" class="VsemMenuRow">
+          <Label class="MenuPickLabel" text="{s:pick3}" />
+          <Label class="MenuPickDetail" text="{s:detail3}" />
+        </Button>
+        <Button id="VsemPick4" class="VsemMenuRow">
+          <Label class="MenuPickLabel" text="{s:pick4}" />
+          <Label class="MenuPickDetail" text="{s:detail4}" />
+        </Button>
+        <Button id="VsemPick5" class="VsemMenuRow">
+          <Label class="MenuPickLabel" text="{s:pick5}" />
+          <Label class="MenuPickDetail" text="{s:detail5}" />
+        </Button>
+      </Panel>
+      <Panel class="VsemMenuNav">
+        <Button id="VsemBack" class="VsemMenuAction"><Label text="{s:back}" /></Button>
+        <Button id="VsemPrev" class="VsemMenuAction"><Label text="{s:previous}" /></Button>
+        <Label class="VsemPage" text="{s:page}" />
+        <Button id="VsemNext" class="VsemMenuAction"><Label text="{s:next}" /></Button>
+        <Button id="VsemClose" class="VsemMenuAction"><Label text="{s:close}" /></Button>
+      </Panel>
+    </Panel>
+    <Panel id="VsemStack" class="VsemStack" hittest="false">
+		<Panel id="VsemBox" class="VsemBox Hidden" hittest="false">
+			<Label id="VsemTitle" class="VsemTitle" text="{s:title}" hittest="false" />
+			<Label id="VsemLine1" class="VsemLine" text="{s:line1}" hittest="false" />
+			<Label id="VsemLine2" class="VsemLine VsemDim" text="{s:line2}" hittest="false" />
+			<Label id="VsemAim" class="VsemAim Empty" text="{s:aim}" hittest="false" />
+		</Panel>
+		<Panel id="VsemLog" class="VsemLog Hidden" hittest="false">
+			<Label id="VsemL0" class="VsemLogLine Empty" text="{s:l0}" hittest="false" />
+			<Label id="VsemL1" class="VsemLogLine Empty" text="{s:l1}" hittest="false" />
+			<Label id="VsemL2" class="VsemLogLine Empty" text="{s:l2}" hittest="false" />
+			<Label id="VsemL3" class="VsemLogLine Empty" text="{s:l3}" hittest="false" />
+			<Label id="VsemL4" class="VsemLogLine Empty" text="{s:l4}" hittest="false" />
+			<Label id="VsemL5" class="VsemLogLine Empty" text="{s:l5}" hittest="false" />
+			<Label id="VsemL6" class="VsemLogLine Empty" text="{s:l6}" hittest="false" />
+			<Label id="VsemL7" class="VsemLogLine Empty" text="{s:l7}" hittest="false" />
+			<Label id="VsemL8" class="VsemLogLine Empty" text="{s:l8}" hittest="false" />
+			<Label id="VsemL9" class="VsemLogLine Empty" text="{s:l9}" hittest="false" />
+		</Panel>
+		</Panel>
+	</Panel>
+</root>

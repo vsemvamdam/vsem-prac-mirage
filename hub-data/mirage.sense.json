@@ -1,0 +1,567 @@
+{
+  "map": "mirage",
+  "revision": 1,
+  "source": {
+    "catalog": "OpenPrefirePrac / VSEM Mirage",
+    "license": "MIT (licenses/OpenPrefirePrac.txt)",
+    "geometry": "Stock Mirage, Source 2",
+    "placementEvidence": "work/pf30/positions/maps/mirage.json",
+    "placementEvidenceSha256": "45d1e05ecd5c4cb3ab6c2f569d4af3d12a80922ac5a14dc98119599605b9d227",
+    "position": "Observed standing pawn origin. Angle copied from the source target; scenario bots turn to face their first combat lane."
+  },
+  "points": {
+    "aSite": {
+      "route": "a_palace",
+      "target": 35,
+      "pose": [
+        -381.65,
+        -2394.97,
+        -163.969,
+        -13.2,
+        38.5
+      ]
+    },
+    "aSecond": {
+      "route": "a_ramp",
+      "target": 13,
+      "pose": [
+        -34.03,
+        -1848.03,
+        -167.969,
+        1.2,
+        60.7
+      ]
+    },
+    "aTickets": {
+      "route": "a_palace",
+      "target": 31,
+      "pose": [
+        -1053.99,
+        -2328.53,
+        -167.969,
+        -6,
+        9.5
+      ]
+    },
+    "aRamp": {
+      "route": "a_ramp",
+      "target": 2,
+      "pose": [
+        738.52,
+        -1711.34,
+        -249.864,
+        0,
+        89.6
+      ]
+    },
+    "aPalace": {
+      "route": "a_palace",
+      "target": 7,
+      "pose": [
+        582.12,
+        -2255.64,
+        -39.969,
+        3.3,
+        43
+      ]
+    },
+    "aJungle": {
+      "route": "a_palace",
+      "target": 43,
+      "pose": [
+        -1275.97,
+        -1436.22,
+        -157.378,
+        1.5,
+        -15.6
+      ]
+    },
+    "aTetris": {
+      "route": "a_ramp",
+      "target": 4,
+      "pose": [
+        179.97,
+        -1598.05,
+        -171.364,
+        12.5,
+        5.8
+      ]
+    },
+    "aScaff": {
+      "route": "a_palace",
+      "target": 25,
+      "pose": [
+        151.72,
+        -2067.15,
+        -167.969,
+        3.6,
+        -169.6
+      ]
+    },
+    "aBoxes": {
+      "route": "a_palace",
+      "target": 30,
+      "pose": [
+        -683.37,
+        -2161.85,
+        -179.969,
+        -9.4,
+        0.5
+      ]
+    },
+    "aBack": {
+      "route": "a_palace",
+      "target": 37,
+      "pose": [
+        -114.03,
+        -2387.97,
+        -164.374,
+        -1.3,
+        85.6
+      ]
+    },
+    "aStairs": {
+      "route": "a_ramp",
+      "target": 5,
+      "pose": [
+        -498.62,
+        -1524.32,
+        -39.969,
+        10.8,
+        -2
+      ]
+    },
+    "aLeft": {
+      "route": "a_ramp",
+      "target": 15,
+      "pose": [
+        -27.28,
+        -2156.93,
+        -167.969,
+        -0.5,
+        90.4
+      ]
+    },
+    "aLong": {
+      "route": "a_palace",
+      "target": 28,
+      "pose": [
+        -780.22,
+        -1698.85,
+        -175.454,
+        -7,
+        -31.5
+      ]
+    },
+    "aDefault": {
+      "route": "a_ramp",
+      "target": 11,
+      "pose": [
+        176.81,
+        -1714.21,
+        -167.969,
+        0.9,
+        87.3
+      ]
+    },
+    "aRampLow": {
+      "route": "a_ramp",
+      "target": 1,
+      "pose": [
+        498.34,
+        -1623.47,
+        -261.135,
+        -0.5,
+        58.1
+      ]
+    },
+    "aRampHigh": {
+      "route": "a_ramp",
+      "target": 6,
+      "pose": [
+        250.85,
+        -1440.16,
+        -175.969,
+        16.6,
+        -28.5
+      ]
+    },
+    "bSite": {
+      "route": "b_retake",
+      "target": 15,
+      "pose": [
+        -2247.19,
+        489.03,
+        -167.969,
+        -0.3,
+        -94.2
+      ]
+    },
+    "bSecond": {
+      "route": "b_retake",
+      "target": 23,
+      "pose": [
+        -1906.58,
+        519.33,
+        -166.218,
+        0.1,
+        -135.1
+      ]
+    },
+    "bMarket": {
+      "route": "b_retake",
+      "target": 12,
+      "pose": [
+        -2367.97,
+        -368.44,
+        -167.969,
+        -0.3,
+        -44.7
+      ]
+    },
+    "bShort": {
+      "route": "b_retake",
+      "target": 25,
+      "pose": [
+        -1359.79,
+        408.3,
+        -167.969,
+        0,
+        -166.2
+      ]
+    },
+    "bFlat": {
+      "route": "b_apts",
+      "target": 5,
+      "pose": [
+        -1871.97,
+        792.6,
+        -47.969,
+        2.6,
+        -11.9
+      ]
+    },
+    "bVan": {
+      "route": "b_retake",
+      "target": 20,
+      "pose": [
+        -2114.03,
+        831.97,
+        -121.504,
+        3,
+        -110.9
+      ]
+    },
+    "bBench": {
+      "route": "b_retake",
+      "target": 21,
+      "pose": [
+        -2508.19,
+        400.34,
+        -167.969,
+        -1.1,
+        -65
+      ]
+    },
+    "bArch": {
+      "route": "b_retake",
+      "target": 9,
+      "pose": [
+        -1495.73,
+        408.56,
+        -166.969,
+        0.1,
+        -121.3
+      ]
+    },
+    "bDoor": {
+      "route": "b_retake",
+      "target": 2,
+      "pose": [
+        -1985.9,
+        -205.44,
+        -166.279,
+        0.7,
+        -56.2
+      ]
+    },
+    "bElevated": {
+      "route": "b_retake",
+      "target": 14,
+      "pose": [
+        -2368.05,
+        777.27,
+        -80.969,
+        4.3,
+        -86.7
+      ]
+    },
+    "bShop": {
+      "route": "b_retake",
+      "target": 18,
+      "pose": [
+        -2411.97,
+        -247.97,
+        -164.994,
+        -1.5,
+        -15.3
+      ]
+    },
+    "bStall": {
+      "route": "b_retake",
+      "target": 16,
+      "pose": [
+        -1969.03,
+        450.03,
+        -159.969,
+        1.3,
+        -110.6
+      ]
+    },
+    "bBack": {
+      "route": "b_retake",
+      "target": 22,
+      "pose": [
+        -2635.97,
+        104.03,
+        -161.505,
+        1.1,
+        -1
+      ]
+    },
+    "bApproach": {
+      "route": "b_apts",
+      "target": 9,
+      "pose": [
+        -1985.14,
+        798.57,
+        -47.969,
+        1.6,
+        -9.7
+      ]
+    },
+    "decisionStart": {
+      "route": "a_palace",
+      "target": 14,
+      "pose": [
+        -1311.97,
+        -1152.61,
+        -167.969,
+        -3.6,
+        -38
+      ]
+    },
+    "bAnchor": {
+      "route": "mid_to_b",
+      "target": 37,
+      "pose": [
+        -2354.74,
+        -298.89,
+        -167.969,
+        -0.5,
+        27.1
+      ]
+    },
+    "aPlantJungle": {
+      "route": "under_to_jungle",
+      "target": 22,
+      "pose": [
+        -495.81,
+        -2093.83,
+        -179.969,
+        2.2,
+        98.8
+      ]
+    },
+    "aPlantPalace": {
+      "route": "under_to_jungle",
+      "target": 24,
+      "pose": [
+        -330.09,
+        -2206.32,
+        -171.677,
+        -0.6,
+        112.4
+      ]
+    },
+    "bPlantBench": {
+      "route": "mid_to_b",
+      "target": 32,
+      "pose": [
+        -2094.97,
+        368.71,
+        -159.969,
+        -0.3,
+        -12.7
+      ]
+    },
+    "bPlantShort": {
+      "route": "b_retake",
+      "target": 17,
+      "pose": [
+        -2001.03,
+        167.19,
+        -159.969,
+        1,
+        -123.7
+      ]
+    }
+  },
+  "sites": {
+    "A": {
+      "secure": [
+        "aSite",
+        "aSecond"
+      ],
+      "retake": [
+        "aTickets",
+        "aJungle"
+      ],
+      "assault": [
+        "aRamp",
+        "aPalace"
+      ],
+      "defenders": [
+        "aScaff",
+        "aLeft",
+        "aBoxes",
+        "aStairs",
+        "aBack",
+        "aLong",
+        "aDefault"
+      ],
+      "attackers": [
+        "aTetris",
+        "aRampLow",
+        "aRampHigh",
+        "aPalace",
+        "aJungle",
+        "aTickets"
+      ],
+      "labels": {
+        "aSite": [
+          "дальние ящики площадки A",
+          "back boxes on A"
+        ],
+        "aSecond": [
+          "передняя сторона площадки A",
+          "front of A"
+        ]
+      },
+      "plant": [
+        "aPlantJungle",
+        "aPlantPalace"
+      ],
+      "nativeTrigger": {
+        "model": "maps/de_mirage/entities/a site_2_60263.vmdl_c",
+        "sha256": "20817307d3984647023be352e31dcc62e7dbe12affc34c6007030e50d6d430f9",
+        "polygonXY": [
+          [
+            -264,
+            -2024
+          ],
+          [
+            -616,
+            -1972
+          ],
+          [
+            -616,
+            -2328
+          ],
+          [
+            -268,
+            -2324
+          ]
+        ]
+      },
+      "radio": [
+        [
+          "Двое вышли с рампы, третий на балконе Пэласа.",
+          "Two out of ramp. Third sighted on palace balcony."
+        ],
+        [
+          "Очередь из Пэласа, дым перед тикетом.",
+          "Shots from palace, smoke in front of ticket."
+        ]
+      ]
+    },
+    "B": {
+      "secure": [
+        "bSite",
+        "bSecond"
+      ],
+      "retake": [
+        "bMarket",
+        "bShort"
+      ],
+      "assault": [
+        "bFlat",
+        "bApproach"
+      ],
+      "defenders": [
+        "bBench",
+        "bArch",
+        "bElevated",
+        "bBack",
+        "bStall",
+        "bShop",
+        "bDoor"
+      ],
+      "attackers": [
+        "bVan",
+        "bApproach",
+        "bShort",
+        "bAnchor",
+        "bMarket",
+        "bFlat"
+      ],
+      "labels": {
+        "bSite": [
+          "под навесом B",
+          "B covered site"
+        ],
+        "bSecond": [
+          "правая сторона B",
+          "right side of B"
+        ]
+      },
+      "plant": [
+        "bPlantBench",
+        "bPlantShort"
+      ],
+      "nativeTrigger": {
+        "model": "maps/de_mirage/entities/b site_2_60265.vmdl_c",
+        "sha256": "0734c0006d8e540f950719f799b794edb941359824cee3e46e02c2a5ce7c849f",
+        "polygonXY": [
+          [
+            -1880,
+            440
+          ],
+          [
+            -2216,
+            440
+          ],
+          [
+            -2216,
+            72
+          ],
+          [
+            -1880,
+            72
+          ]
+        ]
+      },
+      "radio": [
+        [
+          "Шаги в апартах. Второго видели у фургона.",
+          "Steps in apartments. Second contact near van."
+        ],
+        [
+          "Под окном маркета дым. Контакт возле скамейки.",
+          "Smoke below market window. Contact at bench."
+        ]
+      ]
+    }
+  },
+  "decisionStart": "decisionStart"
+}

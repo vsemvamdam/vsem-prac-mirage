@@ -1,0 +1,702 @@
+{
+ "pads": [
+  {
+   "side": "CT",
+   "priority": 0,
+   "num": 1,
+   "sourceId": 22,
+   "origin": {
+    "x": -1776.0,
+    "y": -1976.0,
+    "z": -240.0
+   },
+   "floor": {
+    "x": -1776,
+    "y": -1976,
+    "z": -266.0529052734375
+   },
+   "id": "hu_ct22_connector"
+  },
+  {
+   "side": "T",
+   "priority": 1,
+   "num": 4,
+   "sourceId": 23,
+   "origin": {
+    "x": 1376.0,
+    "y": -304.0,
+    "z": -144.0
+   },
+   "floor": {
+    "x": 1376,
+    "y": -304,
+    "z": -167.91875
+   },
+   "id": "vsem_mirage_window_reserve_4"
+  },
+  {
+   "side": "T",
+   "priority": 1,
+   "num": 3,
+   "sourceId": 24,
+   "origin": {
+    "x": 1376.0,
+    "y": -208.0,
+    "z": -144.0
+   },
+   "floor": {
+    "x": 1376,
+    "y": -208,
+    "z": -167.91875
+   },
+   "id": "vsem_mirage_window_reserve_3"
+  },
+  {
+   "side": "T",
+   "priority": 1,
+   "num": 2,
+   "sourceId": 25,
+   "origin": {
+    "x": 1376.0,
+    "y": -112.0,
+    "z": -144.0
+   },
+   "floor": {
+    "x": 1376,
+    "y": -112,
+    "z": -167.91875
+   },
+   "id": "vsem_mirage_window_reserve_2"
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "num": 1,
+   "sourceId": 26,
+   "origin": {
+    "x": -1976.0,
+    "y": -1812.0,
+    "z": -272.0
+   },
+   "floor": {
+    "x": -1976,
+    "y": -1812,
+    "z": -290.5360900878906
+   },
+   "id": null
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "num": 2,
+   "sourceId": 27,
+   "origin": {
+    "x": -1972.0,
+    "y": -1988.0,
+    "z": -264.0
+   },
+   "floor": {
+    "x": -1972,
+    "y": -1988,
+    "z": -290.40468139648436
+   },
+   "id": null
+  },
+  {
+   "side": "CT",
+   "priority": 0,
+   "num": 2,
+   "sourceId": 28,
+   "origin": {
+    "x": -1776.0,
+    "y": -1800.0,
+    "z": -240.0
+   },
+   "floor": {
+    "x": -1776,
+    "y": -1800,
+    "z": -266.2208740234375
+   },
+   "id": "hu_ct28_jungle"
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "num": 3,
+   "sourceId": 29,
+   "origin": {
+    "x": -1902.0,
+    "y": -1816.0,
+    "z": -240.0
+   },
+   "floor": {
+    "x": -1902,
+    "y": -1816,
+    "z": -276.91875
+   },
+   "id": null
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "num": 4,
+   "sourceId": 30,
+   "origin": {
+    "x": -1902.0,
+    "y": -1976.0,
+    "z": -240.0
+   },
+   "floor": {
+    "x": -1902,
+    "y": -1976,
+    "z": -276.91875
+   },
+   "id": null
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "num": 5,
+   "sourceId": 31,
+   "origin": {
+    "x": -1957.0,
+    "y": -1898.0,
+    "z": -262.0
+   },
+   "floor": {
+    "x": -1957,
+    "y": -1898,
+    "z": -289.2518798828125
+   },
+   "id": null
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "num": 6,
+   "sourceId": 32,
+   "origin": {
+    "x": -1632.0,
+    "y": -2072.0,
+    "z": -240.0
+   },
+   "floor": {
+    "x": -1632,
+    "y": -2072,
+    "z": -260.95509643554686
+   },
+   "id": null
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "num": 7,
+   "sourceId": 33,
+   "origin": {
+    "x": -1598.0,
+    "y": -1732.0,
+    "z": -240.0
+   },
+   "floor": {
+    "x": -1598,
+    "y": -1732,
+    "z": -264.85963745117186
+   },
+   "id": null
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "num": 8,
+   "sourceId": 34,
+   "origin": {
+    "x": -1608.0,
+    "y": -1888.0,
+    "z": -240.0
+   },
+   "floor": {
+    "x": -1608,
+    "y": -1888,
+    "z": -266.8143798828125
+   },
+   "id": null
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "num": 9,
+   "sourceId": 38,
+   "origin": {
+    "x": -1830.0,
+    "y": -1896.0,
+    "z": -240.0
+   },
+   "floor": {
+    "x": -1830,
+    "y": -1896,
+    "z": -269.51024169921874
+   },
+   "id": null
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "num": 10,
+   "sourceId": 39,
+   "origin": {
+    "x": -1552.0,
+    "y": -1808.0,
+    "z": -240.0
+   },
+   "floor": {
+    "x": -1552,
+    "y": -1808,
+    "z": -266.4115783691406
+   },
+   "id": null
+  },
+  {
+   "side": "CT",
+   "priority": 0,
+   "num": 3,
+   "sourceId": 40,
+   "origin": {
+    "x": -1720.0,
+    "y": -1896.0,
+    "z": -240.0
+   },
+   "floor": {
+    "x": -1720,
+    "y": -1896,
+    "z": -267.55372924804686
+   },
+   "id": "hu_ct40_a_default_floor"
+  },
+  {
+   "side": "CT",
+   "priority": 0,
+   "num": 4,
+   "sourceId": 41,
+   "origin": {
+    "x": -1656.0,
+    "y": -1800.0,
+    "z": -240.0
+   },
+   "floor": {
+    "x": -1656,
+    "y": -1800,
+    "z": -267.15883178710936
+   },
+   "id": "hu_ct41_connector"
+  },
+  {
+   "side": "CT",
+   "priority": 0,
+   "num": 5,
+   "sourceId": 42,
+   "origin": {
+    "x": -1656.0,
+    "y": -1976.0,
+    "z": -240.0
+   },
+   "floor": {
+    "x": -1656,
+    "y": -1976,
+    "z": -267.4103271484375
+   },
+   "id": "hu_ct42_jungle"
+  },
+  {
+   "side": "T",
+   "priority": 1,
+   "num": 1,
+   "sourceId": 43,
+   "origin": {
+    "x": 1376.0,
+    "y": -16.0,
+    "z": -144.0
+   },
+   "floor": {
+    "x": 1376,
+    "y": -16,
+    "z": -167.91875
+   },
+   "id": "vsem_mirage_window_reserve_1"
+  },
+  {
+   "side": "T",
+   "priority": 0,
+   "num": 2,
+   "sourceId": 44,
+   "origin": {
+    "x": 1296.0,
+    "y": -352.0,
+    "z": -144.0
+   },
+   "floor": {
+    "x": 1296,
+    "y": -352,
+    "z": -167.91875
+   },
+   "id": "v6e3a5792"
+  },
+  {
+   "side": "T",
+   "priority": 1,
+   "num": 7,
+   "sourceId": 45,
+   "origin": {
+    "x": 1296.0,
+    "y": -256.0,
+    "z": -144.0
+   },
+   "floor": {
+    "x": 1296,
+    "y": -256,
+    "z": -167.91875
+   },
+   "id": "vsem_mirage_window_reserve_7"
+  },
+  {
+   "side": "T",
+   "priority": 1,
+   "num": 6,
+   "sourceId": 46,
+   "origin": {
+    "x": 1296.0,
+    "y": -160.0,
+    "z": -144.0
+   },
+   "floor": {
+    "x": 1296,
+    "y": -160,
+    "z": -167.91875
+   },
+   "id": "vsem_mirage_window_reserve_6"
+  },
+  {
+   "side": "T",
+   "priority": 1,
+   "num": 5,
+   "sourceId": 47,
+   "origin": {
+    "x": 1296.0,
+    "y": -64.0,
+    "z": -144.0
+   },
+   "floor": {
+    "x": 1296,
+    "y": -64,
+    "z": -167.91875
+   },
+   "id": "vsem_mirage_window_reserve_5"
+  },
+  {
+   "side": "T",
+   "priority": 0,
+   "num": 1,
+   "sourceId": 48,
+   "origin": {
+    "x": 1296.0,
+    "y": 32.0,
+    "z": -144.0
+   },
+   "floor": {
+    "x": 1296,
+    "y": 32,
+    "z": -167.91875
+   },
+   "id": "v8bca73f1"
+  },
+  {
+   "side": "T",
+   "priority": 0,
+   "num": 3,
+   "sourceId": 49,
+   "origin": {
+    "x": 1216.0,
+    "y": -16.0,
+    "z": -144.0
+   },
+   "floor": {
+    "x": 1216,
+    "y": -16,
+    "z": -163.91875
+   },
+   "id": "v907ba19b"
+  },
+  {
+   "side": "T",
+   "priority": 0,
+   "num": 4,
+   "sourceId": 50,
+   "origin": {
+    "x": 1216.0,
+    "y": -115.0,
+    "z": -144.0
+   },
+   "floor": {
+    "x": 1216,
+    "y": -115,
+    "z": -163.91875
+   },
+   "id": "v4e2928e8"
+  },
+  {
+   "side": "T",
+   "priority": 0,
+   "num": 5,
+   "sourceId": 51,
+   "origin": {
+    "x": 1216.0,
+    "y": -211.0,
+    "z": -144.0
+   },
+   "floor": {
+    "x": 1216,
+    "y": -211,
+    "z": -163.91875
+   },
+   "id": "vb56dad48"
+  },
+  {
+   "side": "T",
+   "priority": 0,
+   "num": 6,
+   "sourceId": 52,
+   "origin": {
+    "x": 1216.0,
+    "y": -307.0,
+    "z": -144.0
+   },
+   "floor": {
+    "x": 1216,
+    "y": -307,
+    "z": -164.7648193359375
+   },
+   "id": "v0c138120"
+  },
+  {
+   "side": "T",
+   "priority": 0,
+   "num": 10,
+   "sourceId": 53,
+   "origin": {
+    "x": 1136.0,
+    "y": -256.0,
+    "z": -144.0
+   },
+   "floor": {
+    "x": 1136,
+    "y": -256,
+    "z": -164.78659362792968
+   },
+   "id": "veb78e3f5"
+  },
+  {
+   "side": "T",
+   "priority": 0,
+   "num": 9,
+   "sourceId": 54,
+   "origin": {
+    "x": 1136.0,
+    "y": -160.0,
+    "z": -144.0
+   },
+   "floor": {
+    "x": 1136,
+    "y": -160,
+    "z": -164.38125915527343
+   },
+   "id": "ve891423b"
+  },
+  {
+   "side": "T",
+   "priority": 0,
+   "num": 8,
+   "sourceId": 55,
+   "origin": {
+    "x": 1136.0,
+    "y": -64.0,
+    "z": -144.0
+   },
+   "floor": {
+    "x": 1136,
+    "y": -64,
+    "z": -164.45
+   },
+   "id": "va24b13de"
+  },
+  {
+   "side": "T",
+   "priority": 0,
+   "num": 7,
+   "sourceId": 56,
+   "origin": {
+    "x": 1136.0,
+    "y": 32.0,
+    "z": -144.0
+   },
+   "floor": {
+    "x": 1136,
+    "y": 32,
+    "z": -164.73854370117186
+   },
+   "id": "ve3243c6f"
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "num": 11,
+   "sourceId": 57,
+   "origin": {
+    "x": -1552.0,
+    "y": -1968.0,
+    "z": -240.0
+   },
+   "floor": {
+    "x": -1552,
+    "y": -1968,
+    "z": -264.70067138671874
+   },
+   "id": null
+  }
+ ],
+ "stations": [
+  {
+   "zone": "T-Spawn",
+   "pos": {
+    "x": 1216,
+    "y": -182,
+    "z": -164
+   },
+   "yaw": 180
+  },
+  {
+   "zone": "CT-Spawn",
+   "pos": {
+    "x": -1705,
+    "y": -1880,
+    "z": -268
+   },
+   "yaw": 85
+  },
+  {
+   "zone": "A-Site",
+   "pos": {
+    "x": -458.3997802734375,
+    "y": -1934.9000244140625,
+    "z": -179.96875
+   },
+   "yaw": 25.38494873046875,
+   "callout": "BombsiteA"
+  },
+  {
+   "zone": "B-Site",
+   "pos": {
+    "x": -2026.2867431640625,
+    "y": 433.79449462890625,
+    "z": -159.96875
+   },
+   "yaw": 30.006744384765625,
+   "callout": "BombsiteB"
+  },
+  {
+   "zone": "Mid",
+   "pos": {
+    "x": -695.280517578125,
+    "y": -797.95654296875,
+    "z": -263.96875
+   },
+   "yaw": -58.137245178222656,
+   "callout": "Middle"
+  },
+  {
+   "zone": "Retake",
+   "pos": {
+    "x": -1024.316650390625,
+    "y": -1305.062744140625,
+    "z": -159.85418701171875
+   },
+   "yaw": -39.530517578125,
+   "callout": "Jungle"
+  },
+  {
+   "zone": "Execute",
+   "pos": {
+    "x": 663.294677734375,
+    "y": -1396.594482421875,
+    "z": -263.2626953125
+   },
+   "yaw": 61.8255615234375,
+   "callout": "PalaceAlley"
+  },
+  {
+   "zone": "Mid Control",
+   "pos": {
+    "x": 317.551513671875,
+    "y": -154.37811279296875,
+    "z": -165.46875
+   },
+   "yaw": -145.8544921875,
+   "callout": "TopofMid"
+  },
+  {
+   "zone": "Anti-Rush",
+   "pos": {
+    "x": -1933.32861328125,
+    "y": -385.104248046875,
+    "z": -127.484375
+   },
+   "yaw": 64.46365356445312,
+   "callout": "Shop"
+  }
+ ],
+ "sequences": {
+  "A Execute": [
+   "vbb4277a1",
+   "v1ae5efea",
+   "v4169c6de",
+   "v58d008f2"
+  ],
+  "B Execute": [
+   "v53157d39",
+   "v2d509f9b",
+   "v64dd93fc"
+  ],
+  "A Retake": [
+   "hu_ct40_a_default_floor",
+   "hu_a_tetris_smoke_palace",
+   "hu_a_floor_he_ramp"
+  ],
+  "B Retake": [
+   "hu_b_west_smoke_bench",
+   "hu_b_east_smoke_b_exit",
+   "hu_b_bench_he_b_plant"
+  ]
+ },
+ "destinations": {
+  "hu_ct22_connector": "Top Connector",
+  "vsem_mirage_window_reserve_4": "Window",
+  "vsem_mirage_window_reserve_3": "Window",
+  "vsem_mirage_window_reserve_2": "Window",
+  "hu_ct28_jungle": "Jungle",
+  "hu_ct40_a_default_floor": "A Default",
+  "hu_ct41_connector": "Top Connector",
+  "hu_ct42_jungle": "Jungle",
+  "vsem_mirage_window_reserve_1": "Window",
+  "v6e3a5792": "Window",
+  "vsem_mirage_window_reserve_7": "Window",
+  "vsem_mirage_window_reserve_6": "Window",
+  "vsem_mirage_window_reserve_5": "Window",
+  "v8bca73f1": "Window",
+  "v907ba19b": "Window",
+  "v4e2928e8": "Window",
+  "vb56dad48": "Window",
+  "v0c138120": "Window",
+  "veb78e3f5": "Window",
+  "ve891423b": "Window",
+  "va24b13de": "Window",
+  "ve3243c6f": "Window"
+ }
+}

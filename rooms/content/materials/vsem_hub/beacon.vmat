@@ -1,0 +1,8 @@
+Layer0
+{
+ shader "csgo_unlitgeneric.vfx"
+ F_TRANSLUCENT "1"
+ TextureColor "materials/vsem_hub/mint.tga"
+ g_flOpacityScale "0.55"
+ g_vColorTint "[1 1 1 0]"
+}

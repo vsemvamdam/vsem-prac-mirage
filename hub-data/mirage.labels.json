@@ -1,0 +1,475 @@
+{
+  "v3535834e": {
+    "en": "Mid window · T spawn corner",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "III"
+  },
+  "vbb4277a1": {
+    "en": "A stairs",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "II"
+  },
+  "v58d008f2": {
+    "en": "Lamp flash",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "I"
+  },
+  "v1ae5efea": {
+    "en": "Jungle",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "II"
+  },
+  "vee36e993": {
+    "en": "Top connector",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "II"
+  },
+  "v885d6007": {
+    "en": "A main lurk",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "I"
+  },
+  "veeb7fbac": {
+    "en": "Palace lurk",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "I"
+  },
+  "vabace398": {
+    "en": "Top mid",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "I"
+  },
+  "vc5d46018": {
+    "en": "Window · standing",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "I"
+  },
+  "v52bb2de0": {
+    "en": "Short",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "I"
+  },
+  "v53157d39": {
+    "en": "B market window",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "II"
+  },
+  "v2d509f9b": {
+    "en": "B market entrance",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "II"
+  },
+  "v4169c6de": {
+    "en": "CT spawn",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "II"
+  },
+  "vbce4337a": {
+    "en": "Deep A ramp from CT",
+    "side": "CT",
+    "tags": [
+      "defense"
+    ],
+    "difficulty": "II"
+  },
+  "v8bca73f1": {
+    "en": "Window · T spawn 1",
+    "side": "T",
+    "tags": [
+      "execute",
+      "spawn"
+    ],
+    "difficulty": "III"
+  },
+  "v6e3a5792": {
+    "en": "Window · T spawn 2",
+    "side": "T",
+    "tags": [
+      "execute",
+      "spawn"
+    ],
+    "difficulty": "III"
+  },
+  "v907ba19b": {
+    "en": "Window · T spawn 3",
+    "side": "T",
+    "tags": [
+      "execute",
+      "spawn"
+    ],
+    "difficulty": "III"
+  },
+  "v4e2928e8": {
+    "en": "Window · T spawn 4",
+    "side": "T",
+    "tags": [
+      "execute",
+      "spawn"
+    ],
+    "difficulty": "III"
+  },
+  "vb56dad48": {
+    "en": "Window · T spawn 5",
+    "side": "T",
+    "tags": [
+      "execute",
+      "spawn"
+    ],
+    "difficulty": "III"
+  },
+  "v0c138120": {
+    "en": "Window · T spawn 6",
+    "side": "T",
+    "tags": [
+      "execute",
+      "spawn"
+    ],
+    "difficulty": "III"
+  },
+  "ve3243c6f": {
+    "en": "Window · T spawn 7",
+    "side": "T",
+    "tags": [
+      "execute",
+      "spawn"
+    ],
+    "difficulty": "III"
+  },
+  "va24b13de": {
+    "en": "Window · T spawn 8",
+    "side": "T",
+    "tags": [
+      "execute",
+      "spawn"
+    ],
+    "difficulty": "III"
+  },
+  "ve891423b": {
+    "en": "Window · T spawn 9",
+    "side": "T",
+    "tags": [
+      "execute",
+      "spawn"
+    ],
+    "difficulty": "III"
+  },
+  "veb78e3f5": {
+    "en": "Window · T spawn 10",
+    "side": "T",
+    "tags": [
+      "execute",
+      "spawn"
+    ],
+    "difficulty": "III"
+  },
+  "vd85d851d": {
+    "en": "Connector · variation 2",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "II"
+  },
+  "v06d3c397": {
+    "en": "Connector · variation 3",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "II"
+  },
+  "v1ef27a97": {
+    "en": "Jungle · variation 2",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "I"
+  },
+  "v945dabe9": {
+    "en": "Jungle · variation 3",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "II"
+  },
+  "v77afdbf5": {
+    "en": "Jungle · variation 4",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "I"
+  },
+  "v6f38392e": {
+    "en": "Jungle and connector from palace",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "II"
+  },
+  "v51f9368a": {
+    "en": "Market window · variation 2",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "II"
+  },
+  "vfbc14976": {
+    "en": "Short · variation 2",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "II"
+  },
+  "v4a70125d": {
+    "en": "Short · medium throw",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "II"
+  },
+  "vf6775926": {
+    "en": "Stairs · medium throw",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "II"
+  },
+  "v03d0101f": {
+    "en": "Ticket from Tetris",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "I"
+  },
+  "v1a77214e": {
+    "en": "Top mid · variation 2",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "I"
+  },
+  "v7c33c1c6": {
+    "en": "Window · step throw",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "III"
+  },
+  "v2ba3d19e": {
+    "en": "Window from T spawn · stop before release",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "III"
+  },
+  "v3984b4d0": {
+    "en": "A default incendiary",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "I"
+  },
+  "vd85ab8c6": {
+    "en": "Bench molotov",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "II"
+  },
+  "v66563f94": {
+    "en": "Stairs molotov",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "I"
+  },
+  "v64dd93fc": {
+    "en": "B running flash",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "III"
+  },
+  "v1f291e66": {
+    "en": "Jungle flash",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "II"
+  },
+  "vsee168caab": {
+    "en": "Stairs from palace · point 20",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "I"
+  },
+  "vsf0bd49803": {
+    "en": "Jungle from ramp · point 6",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "I"
+  },
+  "vs0fea65a13": {
+    "en": "Ticket from palace · point 13",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "I"
+  },
+  "vs3470e4b2a": {
+    "en": "Market window on B retake · point 31",
+    "side": "CT",
+    "tags": [
+      "retake"
+    ],
+    "difficulty": "I"
+  },
+  "vs94dbc48e2": {
+    "en": "Market door on B retake · point 6",
+    "side": "CT",
+    "tags": [
+      "retake"
+    ],
+    "difficulty": "I"
+  },
+  "vsf162a61ed": {
+    "en": "Top mid from underpass · point 13",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "I"
+  },
+  "vsem_mirage_stairs_tetris_stand": {
+    "en": "A stairs from Tetris · standing",
+    "side": "T",
+    "tags": [
+      "execute"
+    ],
+    "difficulty": "I"
+  },
+  "vsem_mirage_window_reserve_1": {
+    "en": "Window · reserve T spawn 1",
+    "side": "T",
+    "tags": [
+      "execute",
+      "spawn"
+    ],
+    "difficulty": "III"
+  },
+  "vsem_mirage_window_reserve_2": {
+    "en": "Window · reserve T spawn 2",
+    "side": "T",
+    "tags": [
+      "execute",
+      "spawn"
+    ],
+    "difficulty": "III"
+  },
+  "vsem_mirage_window_reserve_3": {
+    "en": "Window · reserve T spawn 3",
+    "side": "T",
+    "tags": [
+      "execute",
+      "spawn"
+    ],
+    "difficulty": "III"
+  },
+  "vsem_mirage_window_reserve_4": {
+    "en": "Window · reserve T spawn 4",
+    "side": "T",
+    "tags": [
+      "execute",
+      "spawn"
+    ],
+    "difficulty": "III"
+  },
+  "vsem_mirage_window_reserve_5": {
+    "en": "Window · reserve T spawn 5",
+    "side": "T",
+    "tags": [
+      "execute",
+      "spawn"
+    ],
+    "difficulty": "III"
+  },
+  "vsem_mirage_window_reserve_6": {
+    "en": "Window · reserve T spawn 6",
+    "side": "T",
+    "tags": [
+      "execute",
+      "spawn"
+    ],
+    "difficulty": "III"
+  },
+  "vsem_mirage_window_reserve_7": {
+    "en": "Window · reserve T spawn 7",
+    "side": "T",
+    "tags": [
+      "execute",
+      "spawn"
+    ],
+    "difficulty": "III"
+  }
+}

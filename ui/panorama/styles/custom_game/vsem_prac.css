@@ -1,0 +1,122 @@
+.VsemRoot
+{
+	width: 100%;
+	height: 100%;
+	flow-children: none;
+}
+.VsemMenu {
+    horizontal-align: center;
+    vertical-align: center;
+    width: 820px;
+    padding: 25px 30px 22px 30px;
+    flow-children: down;
+    background-color: #191a1cf7;
+    border: 1px solid #55585c;
+    border-top: 4px solid #f79443;
+}
+.VsemMenuHeader { width: 100%; flow-children: down; margin-bottom: 16px; }
+.VsemBrand { color: #f99d5b; font-size: 15px; font-weight: bold; letter-spacing: 3px; }
+.VsemMenuTitle { color: #f8f7f2; font-size: 35px; font-weight: bold; margin-top: 3px; }
+.VsemMenuSummary { color: #c7c8ca; font-size: 17px; margin-top: 5px; max-width: 740px; }
+.VsemMenuGrid { width: 100%; flow-children: right-wrap; }
+.VsemMenuRow { width: 368px; min-height: 64px; margin: 3px 6px 3px 0px; padding: 10px 14px; background-color: #2b2c2f; border-left: 2px solid #56585c; flow-children: down; }
+.MenuPickLabel { color: #ffffff; font-size: 20px; font-weight: bold; }
+.MenuPickDetail { color: #c9caca; font-size: 14px; }
+.VsemMenuRow:hover,.VsemMenuAction:hover { background-color: #483a31; border-left: 2px solid #f79443; }
+.VsemMenuNav { width: 100%; flow-children: right; margin-top: 15px; }
+.VsemMenuAction { margin-right: 6px; padding: 6px 14px; background-color: #333538; border: 1px solid #4a4b4d; }
+.VsemMenuAction Label,.VsemPage { color: #f0efec; font-size: 16px; }
+.VsemPage { vertical-align: center; margin-right: 6px; }
+.Closed { visibility: collapse; }
+
+.VsemStack
+{
+	horizontal-align: left;
+	vertical-align: top;
+	margin-top: 290px;
+	margin-left: 18px;
+	flow-children: down;
+}
+
+.VsemBox,
+.VsemLog
+{
+	max-width: 560px;
+	flow-children: down;
+	background-color: #0d1014d9;
+	border-radius: 6px;
+	border-left: 3px solid #f79443;
+	opacity: 1;
+	transition-property: opacity;
+	transition-duration: 0.2s;
+}
+
+.VsemBox
+{
+	padding: 10px 14px 12px 14px;
+}
+
+.VsemLog
+{
+	margin-top: 6px;
+	padding: 8px 14px 10px 14px;
+	border-left: 3px solid #8fa3b8;
+	background-color: #0d1014c4;
+}
+
+.VsemBox.Hidden,
+.VsemLog.Hidden
+{
+	opacity: 0;
+}
+
+.VsemTitle
+{
+	font-size: 22px;
+	font-weight: bold;
+	color: #ffffff;
+}
+
+.VsemLine
+{
+	margin-top: 3px;
+	font-size: 17px;
+	color: #e3e6ea;
+}
+
+.VsemDim
+{
+	font-size: 15px;
+	color: #9ca5af;
+}
+
+.VsemAim
+{
+	margin-top: 6px;
+	font-size: 17px;
+	font-weight: bold;
+	color: #f79443;
+}
+
+.VsemAim.Empty
+{
+	visibility: collapse;
+}
+
+.VsemLine,
+.VsemAim
+{
+	max-width: 532px;
+}
+
+.VsemLogLine
+{
+	font-size: 16px;
+	color: #e3e6ea;
+	margin-top: 1px;
+}
+
+.VsemLogLine.Empty
+{
+	visibility: collapse;
+}

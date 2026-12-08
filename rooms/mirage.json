@@ -1,0 +1,66 @@
+{
+  "start": [
+    1248,
+    764,
+    1025,
+    0,
+    90
+  ],
+  "radius": 440,
+  "stations": [
+    {
+      "screen": "utility",
+      "pos": [
+        1088,
+        997,
+        1025
+      ],
+      "radius": 39
+    },
+    {
+      "screen": "prefire",
+      "pos": [
+        1248,
+        997,
+        1025
+      ],
+      "radius": 39
+    },
+    {
+      "screen": "aim",
+      "pos": [
+        1408,
+        997,
+        1025
+      ],
+      "radius": 39
+    },
+    {
+      "screen": "sense",
+      "pos": [
+        1437,
+        920,
+        1025
+      ],
+      "radius": 39
+    },
+    {
+      "screen": "stats",
+      "pos": [
+        1059,
+        920,
+        1025
+      ],
+      "radius": 39
+    },
+    {
+      "screen": "programs",
+      "pos": [
+        1437,
+        801,
+        1025
+      ],
+      "radius": 39
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+[
+ {
+  "id": "match_mirage_79107_07476",
+  "name": "Flash · Top Mid → A Site",
+  "nameEn": "Flash · Top Mid → A Site",
+  "side": "T",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 182.7285,
+   "y": -228.3528,
+   "z": -151.9688
+  },
+  "ang": {
+   "pitch": -7.89505,
+   "yaw": -145.06073
+  },
+  "dest": {
+   "x": -689.615,
+   "y": -837.797,
+   "z": -186.26
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "A Site",
+  "source": {
+   "player": "b1t",
+   "team": "Natus Vincere",
+   "match": "Natus Vincere vs FURIA",
+   "event": "IEM Rio 2026",
+   "round": 11,
+   "tick": 79107,
+   "date": "2026-04-14",
+   "url": "https://www.hltv.org/matches/2393228/natus-vincere-vs-furia-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-17bc5760/2393228/natus-vincere-vs-furia-m1-mirage.dem",
+   "effect": {
+    "opponentsFlashed": 2,
+    "longestSeconds": 4.03
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 4
+   }
+  },
+  "recipeHash": "04dc62c4b84cb6d2b9902605f19efeef136d0b782f30dd6c6542260487146e20"
+ },
+ {
+  "id": "match_mirage_64455_07476",
+  "name": "Flash · Palace Interior → CT Spawn",
+  "nameEn": "Flash · Palace Interior → CT Spawn",
+  "side": "T",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 18.6639,
+   "y": -2300.521,
+   "z": -39.9688
+  },
+  "ang": {
+   "pitch": 7.47791,
+   "yaw": 86.80676
+  },
+  "dest": {
+   "x": 29.154,
+   "y": -2112.489,
+   "z": -35.969
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "CT Spawn",
+  "source": {
+   "player": "b1t",
+   "team": "Natus Vincere",
+   "match": "Natus Vincere vs FURIA",
+   "event": "IEM Rio 2026",
+   "round": 9,
+   "tick": 64455,
+   "date": "2026-04-14",
+   "url": "https://www.hltv.org/matches/2393228/natus-vincere-vs-furia-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-17bc5760/2393228/natus-vincere-vs-furia-m1-mirage.dem",
+   "effect": {
+    "opponentsFlashed": 2,
+    "longestSeconds": 1.08
+   },
+   "aliveAtThrow": {
+    "own": 2,
+    "opponents": 4
+   }
+  },
+  "recipeHash": "ef6dc8ebe25327352d1349a9790bd33ef8362d44fe8794caae5008ecb08f99e4"
+ },
+ {
+  "id": "match_mirage_85742_01925",
+  "name": "Flash · Jungle → A Site",
+  "nameEn": "Flash · Jungle → A Site",
+  "side": "CT",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": -992.0565,
+   "y": -1350.2604,
+   "z": -163.9197
+  },
+  "ang": {
+   "pitch": -12.46056,
+   "yaw": -20.54889
+  },
+  "dest": {
+   "x": -19.704,
+   "y": -1714.753,
+   "z": -124.952
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "A Site",
+  "source": {
+   "player": "YEKINDAR",
+   "team": "FURIA",
+   "match": "Natus Vincere vs FURIA",
+   "event": "IEM Rio 2026",
+   "round": 12,
+   "tick": 85742,
+   "date": "2026-04-14",
+   "url": "https://www.hltv.org/matches/2393228/natus-vincere-vs-furia-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-17bc5760/2393228/natus-vincere-vs-furia-m1-mirage.dem",
+   "effect": {
+    "opponentsFlashed": 1,
+    "longestSeconds": 4.77
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 5
+   }
+  },
+  "recipeHash": "79d11439a58639e9fe1dcd963fef0da0342fa2ba6cc5750156b44a525d7055b4"
+ },
+ {
+  "id": "match_mirage_78649_43326",
+  "name": "Flash · Top Mid → A Site",
+  "nameEn": "Flash · Top Mid → A Site",
+  "side": "T",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 330.1948,
+   "y": -518.7663,
+   "z": -162.1466
+  },
+  "ang": {
+   "pitch": -8.93155,
+   "yaw": -163.45184
+  },
+  "dest": {
+   "x": -684.724,
+   "y": -820.325,
+   "z": -178.582
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "A Site",
+  "source": {
+   "player": "Aleksib",
+   "team": "Natus Vincere",
+   "match": "Natus Vincere vs FURIA",
+   "event": "IEM Rio 2026",
+   "round": 11,
+   "tick": 78649,
+   "date": "2026-04-14",
+   "url": "https://www.hltv.org/matches/2393228/natus-vincere-vs-furia-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-17bc5760/2393228/natus-vincere-vs-furia-m1-mirage.dem",
+   "effect": {
+    "opponentsFlashed": 1,
+    "longestSeconds": 4.4
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 4
+   }
+  },
+  "recipeHash": "9b6a81afc82129beeff7b88412ac90185d8fb3e0e574d79743b4252a826731ab"
+ },
+ {
+  "id": "match_mirage_118726_82290",
+  "name": "Flash · Side Alley → Sniper’s Nest",
+  "nameEn": "Flash · Side Alley → Sniper’s Nest",
+  "side": "T",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 399.2775,
+   "y": 273.6519,
+   "z": -255.6196
+  },
+  "ang": {
+   "pitch": -13.28796,
+   "yaw": -107.07035
+  },
+  "dest": {
+   "x": 104.709,
+   "y": -673.433,
+   "z": -167.917
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "Sniper’s Nest",
+  "source": {
+   "player": "molodoy",
+   "team": "FURIA",
+   "match": "Natus Vincere vs FURIA",
+   "event": "IEM Rio 2026",
+   "round": 15,
+   "tick": 118726,
+   "date": "2026-04-14",
+   "url": "https://www.hltv.org/matches/2393228/natus-vincere-vs-furia-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-17bc5760/2393228/natus-vincere-vs-furia-m1-mirage.dem",
+   "effect": {
+    "opponentsFlashed": 1,
+    "longestSeconds": 2.96
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 5
+   }
+  },
+  "recipeHash": "d745aca3ad63e80b4b8c95a1f2634cb897bf322750269d93e6b2b8f4d401fb9f"
+ },
+ {
+  "id": "match_mirage_54301_00492",
+  "name": "Flash · A Site → CT Spawn",
+  "nameEn": "Flash · A Site → CT Spawn",
+  "side": "CT",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": -431.8997,
+   "y": -1963.9967,
+   "z": -179.9688
+  },
+  "ang": {
+   "pitch": -25.64758,
+   "yaw": -142.13046
+  },
+  "dest": {
+   "x": -967.265,
+   "y": -2380.28,
+   "z": -149.602
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "CT Spawn",
+  "source": {
+   "player": "KSCERATO",
+   "team": "FURIA",
+   "match": "Natus Vincere vs FURIA",
+   "event": "IEM Rio 2026",
+   "round": 7,
+   "tick": 54301,
+   "date": "2026-04-14",
+   "url": "https://www.hltv.org/matches/2393228/natus-vincere-vs-furia-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-17bc5760/2393228/natus-vincere-vs-furia-m1-mirage.dem",
+   "effect": {
+    "opponentsFlashed": 1,
+    "longestSeconds": 1.97
+   },
+   "aliveAtThrow": {
+    "own": 1,
+    "opponents": 2
+   }
+  },
+  "recipeHash": "be77819a074dd04aae3a9cd6663712535ffac9b172f02e4a61a56da22863851a"
+ }
+]

@@ -1,0 +1,1564 @@
+{
+ "map": "mirage",
+ "protocol": "upright-1",
+ "geometry": "E66CDF1AE6A976F6F6BA510A2ADDD04B25A4C1CFD811F51F1EF13F0954E6E350",
+ "baselineCards": 57,
+ "project": "private VSEM Training Hub",
+ "lineups": [
+  {
+   "id": "hu_ct22_connector",
+   "name": "Верх коннектора с CT-спавна 1",
+   "type": "smoke",
+   "jump": false,
+   "side": "CT",
+   "desc": "С назначенного CT-спавна, сразу с места. Наведите прицел по ориентиру упражнения. Полный бросок ЛКМ.",
+   "pos": {
+    "x": -1776,
+    "y": -1976,
+    "z": -263.9688
+   },
+   "ang": {
+    "pitch": -49.5,
+    "yaw": 24.91
+   },
+   "dest": {
+    "x": -611.52,
+    "y": -1368.77,
+    "z": -165.97
+   },
+   "thr": 65,
+   "physicsProtocol": "upright-1",
+   "recipeHash": "2eb92cae4521368a13cd1a98d90294ca0555aa1bb1fe3ac1b187abe1f1b6679b"
+  },
+  {
+   "id": "hu_ct28_jungle",
+   "name": "Джангл с CT-спавна 2",
+   "type": "smoke",
+   "jump": false,
+   "side": "CT",
+   "desc": "С назначенного CT-спавна, сразу с места. Наведите прицел по ориентиру упражнения. Полный бросок ЛКМ.",
+   "pos": {
+    "x": -1776,
+    "y": -1800,
+    "z": -263.9688
+   },
+   "ang": {
+    "pitch": -46.5,
+    "yaw": 37.39
+   },
+   "dest": {
+    "x": -765.74,
+    "y": -1557.873,
+    "z": -165.969
+   },
+   "thr": 65,
+   "physicsProtocol": "upright-1",
+   "recipeHash": "d28601a74d8f59904dcaeffab27e281b158c204bc56bad7ba4f033169ec83ccf"
+  },
+  {
+   "id": "hu_ct40_a_default_floor",
+   "name": "Дым у ящиков A для ретейка с CT-спавна 3",
+   "type": "smoke",
+   "jump": false,
+   "side": "CT",
+   "desc": "С назначенного CT-спавна, сразу с места. Наведите прицел по ориентиру упражнения. Полный бросок ЛКМ.",
+   "pos": {
+    "x": -1720,
+    "y": -1896,
+    "z": -267.6023
+   },
+   "ang": {
+    "pitch": -58,
+    "yaw": -6.6
+   },
+   "dest": {
+    "x": -325.834,
+    "y": -2101.456,
+    "z": -167
+   },
+   "thr": 65,
+   "physicsProtocol": "upright-1",
+   "recipeHash": "6be590e0ed34b473e10f571b0cec0b4d16ff351679166d23768aa3d8c754dad9"
+  },
+  {
+   "id": "hu_ct41_connector",
+   "name": "Верх коннектора с CT-спавна 4",
+   "type": "smoke",
+   "jump": false,
+   "side": "CT",
+   "desc": "С назначенного CT-спавна, сразу с места. Наведите прицел по ориентиру упражнения. Полный бросок ЛКМ.",
+   "pos": {
+    "x": -1656,
+    "y": -1800,
+    "z": -267.2064
+   },
+   "ang": {
+    "pitch": -60,
+    "yaw": 29.61
+   },
+   "dest": {
+    "x": -611.52,
+    "y": -1368.77,
+    "z": -165.97
+   },
+   "thr": 65,
+   "physicsProtocol": "upright-1",
+   "recipeHash": "97a545a2d1ca46d289db24fa7b89be322a3d28d7818d05ea7a7c0355c97898f4"
+  },
+  {
+   "id": "hu_ct42_jungle",
+   "name": "Джангл с CT-спавна 5",
+   "type": "smoke",
+   "jump": false,
+   "side": "CT",
+   "desc": "С назначенного CT-спавна, сразу с места. Наведите прицел по ориентиру упражнения. Полный бросок ЛКМ.",
+   "pos": {
+    "x": -1656,
+    "y": -1976,
+    "z": -267.4583
+   },
+   "ang": {
+    "pitch": -58.5,
+    "yaw": 41.66
+   },
+   "dest": {
+    "x": -765.74,
+    "y": -1557.873,
+    "z": -165.969
+   },
+   "thr": 65,
+   "physicsProtocol": "upright-1",
+   "recipeHash": "3bb017a81350143c15241ba30340a0b9b806be1cfee3cad91d94415e06f72593"
+  },
+  {
+   "id": "hu_a_tetris_smoke_palace",
+   "name": "Дым на выход Palace с Тетриса",
+   "type": "smoke",
+   "jump": false,
+   "side": "CT",
+   "desc": "Стоя на стартовой отметке, наведите прицел по ориентиру упражнения. Полный бросок ЛКМ.",
+   "pos": {
+    "x": -30.469,
+    "y": -1418.031,
+    "z": -167.9688
+   },
+   "ang": {
+    "pitch": -77.4,
+    "yaw": -90.37
+   },
+   "dest": {
+    "x": -34.79,
+    "y": -2081.32,
+    "z": -36.97
+   },
+   "thr": 65,
+   "physicsProtocol": "upright-1",
+   "recipeHash": "be8d6f5f17691529e0b66751ae33b6f2a83cb776df24e99e6345b289a89ddf3b"
+  },
+  {
+   "id": "hu_a_floor_smoke_ramp",
+   "name": "Дым против выхода с рампы с плента A",
+   "type": "smoke",
+   "jump": false,
+   "side": "CT",
+   "desc": "Стоя на стартовой отметке, наведите прицел по ориентиру упражнения. Полный бросок ЛКМ.",
+   "pos": {
+    "x": -240,
+    "y": -2000,
+    "z": -167.9688
+   },
+   "ang": {
+    "pitch": 35.4,
+    "yaw": 54.02
+   },
+   "dest": {
+    "x": 19.34,
+    "y": -1642.85,
+    "z": -169.97
+   },
+   "thr": 65,
+   "physicsProtocol": "upright-1",
+   "recipeHash": "93cb72d9323c980f438ae23b7fbfd4e2b5b62384922d0c528f6554a44dad9014"
+  },
+  {
+   "id": "hu_b_east_smoke_b_exit",
+   "name": "Дым на дальний край апартаментов с восточной стороны B",
+   "type": "smoke",
+   "jump": false,
+   "side": "CT",
+   "desc": "Стоя на стартовой отметке, наведите прицел по ориентиру упражнения. Полный бросок ЛКМ.",
+   "pos": {
+    "x": -1769,
+    "y": 503,
+    "z": -165.7188
+   },
+   "ang": {
+    "pitch": -78.6,
+    "yaw": 160.35
+   },
+   "dest": {
+    "x": -2313.6,
+    "y": 712.56,
+    "z": -41
+   },
+   "thr": 65,
+   "physicsProtocol": "upright-1",
+   "recipeHash": "e1a38c4162126d90a821fa7341cf64ee06ddb5e6c4c739e0ddb01885c8e866f8"
+  },
+  {
+   "id": "hu_b_mid_smoke_b_apartments",
+   "name": "Глубокий дым в апартаменты с B",
+   "type": "smoke",
+   "jump": false,
+   "side": "CT",
+   "desc": "Стоя на стартовой отметке, наведите прицел по ориентиру упражнения. Полный бросок ЛКМ.",
+   "pos": {
+    "x": -1907,
+    "y": 519,
+    "z": -166.3416
+   },
+   "ang": {
+    "pitch": -26,
+    "yaw": 49.1
+   },
+   "dest": {
+    "x": -1520,
+    "y": 785,
+    "z": -51
+   },
+   "thr": 65,
+   "physicsProtocol": "upright-1",
+   "recipeHash": "556bf69a1d1502e7ca3cf8582d666be6d8ef1fa161e83737385b11f42f1d53f2"
+  },
+  {
+   "id": "hu_b_west_smoke_bench",
+   "name": "Дым на скамейку с северной стороны B",
+   "type": "smoke",
+   "jump": false,
+   "side": "T",
+   "desc": "Стоя на стартовой отметке, наведите прицел по ориентиру упражнения. Полный бросок ЛКМ.",
+   "pos": {
+    "x": -2329.03,
+    "y": 770.14,
+    "z": -126.4513
+   },
+   "ang": {
+    "pitch": -79.4,
+    "yaw": -111.46
+   },
+   "dest": {
+    "x": -2517.611,
+    "y": 290.459,
+    "z": -165.969
+   },
+   "thr": 65,
+   "physicsProtocol": "upright-1",
+   "recipeHash": "c98e609d5a71b24ab8d8f386a4ab6288bf1d8fcb0d9397b43db4bdc4fdd326ef"
+  },
+  {
+   "id": "hu_under_lower_connector",
+   "name": "Дым в нижний коннектор с мида",
+   "type": "smoke",
+   "jump": false,
+   "side": "T",
+   "desc": "Стоя на стартовой отметке, наведите прицел по ориентиру упражнения. Полный бросок ЛКМ.",
+   "pos": {
+    "x": -445,
+    "y": -450,
+    "z": -166.861
+   },
+   "ang": {
+    "pitch": 6.6,
+    "yaw": -126.84
+   },
+   "dest": {
+    "x": -618.205,
+    "y": -895.653,
+    "z": -245.969
+   },
+   "thr": 65,
+   "physicsProtocol": "upright-1",
+   "recipeHash": "bec0504c251cd475567ce8d4ba1846845faae6e36ea7c9f8f349c361bffeeaa5"
+  },
+  {
+   "id": "hu_ramp_stairs",
+   "name": "HE на лестницу A с рампы",
+   "type": "he",
+   "jump": false,
+   "side": "T",
+   "desc": "Стоя на стартовой отметке, наведите прицел по ориентиру упражнения. Полный бросок ЛКМ.",
+   "pos": {
+    "x": 460.969,
+    "y": -1520.031,
+    "z": -242.4465
+   },
+   "ang": {
+    "pitch": -23.4,
+    "yaw": -175.89
+   },
+   "dest": {
+    "x": -520.43,
+    "y": -1590.56,
+    "z": -37.97
+   },
+   "thr": 100,
+   "physicsProtocol": "upright-1",
+   "recipeHash": "df3d4bf5d1dd38cde972a8b378bce924a3be8d61d43011537a9ec87c9220a572"
+  },
+  {
+   "id": "hu_a_floor_he_ramp",
+   "name": "HE против выхода с рампы с плента A",
+   "type": "he",
+   "jump": false,
+   "side": "CT",
+   "desc": "Стоя на стартовой отметке, наведите прицел по ориентиру упражнения. Полный бросок ЛКМ.",
+   "pos": {
+    "x": -240,
+    "y": -2000,
+    "z": -167.9688
+   },
+   "ang": {
+    "pitch": 33,
+    "yaw": 54.02
+   },
+   "dest": {
+    "x": 19.34,
+    "y": -1642.85,
+    "z": -169.97
+   },
+   "thr": 100,
+   "physicsProtocol": "upright-1",
+   "recipeHash": "37aa42be1731df5a7724eb57ea5964fbb362da465d800228ca0de3bbc2b8eee4"
+  },
+  {
+   "id": "hu_a_floor_he_jungle",
+   "name": "HE в джангл с плента A",
+   "type": "he",
+   "jump": false,
+   "side": "T",
+   "desc": "Стоя на стартовой отметке, наведите прицел по ориентиру упражнения. Полный бросок ЛКМ.",
+   "pos": {
+    "x": -240,
+    "y": -2000,
+    "z": -167.9688
+   },
+   "ang": {
+    "pitch": 8,
+    "yaw": 139.94
+   },
+   "dest": {
+    "x": -765.74,
+    "y": -1557.873,
+    "z": -165.969
+   },
+   "thr": 100,
+   "physicsProtocol": "upright-1",
+   "recipeHash": "28efda468ef828d2cd126f7dd3f48529463579fdb9f733bcab31a6406a5f76b4"
+  },
+  {
+   "id": "hu_b_east_he_b_exit",
+   "name": "HE на дальний край апартаментов с B",
+   "type": "he",
+   "jump": false,
+   "side": "CT",
+   "desc": "Стоя на стартовой отметке, наведите прицел по ориентиру упражнения. Полный бросок ЛКМ.",
+   "pos": {
+    "x": -1769,
+    "y": 503,
+    "z": -165.7188
+   },
+   "ang": {
+    "pitch": -13,
+    "yaw": 162.95
+   },
+   "dest": {
+    "x": -2313.6,
+    "y": 712.56,
+    "z": -41
+   },
+   "thr": 100,
+   "physicsProtocol": "upright-1",
+   "recipeHash": "eade03b3fb92f11abc1a8f54d8f72d003499d5794c77ec84b7abcce54880c830"
+  },
+  {
+   "id": "hu_b_mid_he_b_apartments",
+   "name": "HE в коридор апартаментов с B",
+   "type": "he",
+   "jump": false,
+   "side": "CT",
+   "desc": "Стоя на стартовой отметке, наведите прицел по ориентиру упражнения. Полный бросок ЛКМ.",
+   "pos": {
+    "x": -1907,
+    "y": 519,
+    "z": -166.3416
+   },
+   "ang": {
+    "pitch": -24.4,
+    "yaw": 45.5
+   },
+   "dest": {
+    "x": -1520,
+    "y": 785,
+    "z": -51
+   },
+   "thr": 100,
+   "physicsProtocol": "upright-1",
+   "recipeHash": "720ff9377409c981dcebebbe24b1f04ad7e9df4a8106b28ed556cb8dd02fe024"
+  },
+  {
+   "id": "hu_b_bench_he_b_plant",
+   "name": "HE на юго-восточную сторону B от скамейки",
+   "type": "he",
+   "jump": false,
+   "side": "CT",
+   "desc": "Стоя на стартовой отметке, наведите прицел по ориентиру упражнения. Полный бросок ЛКМ.",
+   "pos": {
+    "x": -2508,
+    "y": 400,
+    "z": -167.9688
+   },
+   "ang": {
+    "pitch": 0.6,
+    "yaw": -39.53
+   },
+   "dest": {
+    "x": -2010,
+    "y": 308,
+    "z": -166
+   },
+   "thr": 100,
+   "physicsProtocol": "upright-1",
+   "recipeHash": "2ef970043e812f3c751debe98b30c7951b8776808e1310199b84076247d49e87"
+  }
+ ],
+ "labels": {
+  "hu_ct22_connector": {
+   "en": "Upper connector from CT spawn 1",
+   "side": "CT",
+   "tags": [
+    "defense",
+    "spawn"
+   ],
+   "difficulty": "II",
+   "hintEn": "From the marked CT spawn, align with the aim guide and make a full primary throw while standing.",
+   "nativeAimSurface": null
+  },
+  "hu_ct28_jungle": {
+   "en": "Jungle from CT spawn 2",
+   "side": "CT",
+   "tags": [
+    "retake",
+    "spawn"
+   ],
+   "difficulty": "II",
+   "hintEn": "From the marked CT spawn, align with the aim guide and make a full primary throw while standing.",
+   "nativeAimSurface": null
+  },
+  "hu_ct40_a_default_floor": {
+   "en": "A-site box smoke for retake from CT spawn 3",
+   "side": "CT",
+   "tags": [
+    "retake",
+    "spawn"
+   ],
+   "difficulty": "II",
+   "hintEn": "From the marked CT spawn, align with the aim guide and make a full primary throw while standing.",
+   "nativeAimSurface": null
+  },
+  "hu_ct41_connector": {
+   "en": "Upper connector from CT spawn 4",
+   "side": "CT",
+   "tags": [
+    "defense",
+    "spawn"
+   ],
+   "difficulty": "II",
+   "hintEn": "From the marked CT spawn, align with the aim guide and make a full primary throw while standing.",
+   "nativeAimSurface": null
+  },
+  "hu_ct42_jungle": {
+   "en": "Jungle from CT spawn 5",
+   "side": "CT",
+   "tags": [
+    "retake",
+    "spawn"
+   ],
+   "difficulty": "II",
+   "hintEn": "From the marked CT spawn, align with the aim guide and make a full primary throw while standing.",
+   "nativeAimSurface": null
+  },
+  "hu_a_tetris_smoke_palace": {
+   "en": "Palace exit smoke from Tetris",
+   "side": "CT",
+   "tags": [
+    "retake"
+   ],
+   "difficulty": "II",
+   "hintEn": "Stand on the marked origin, align with the aim guide and make a full primary throw.",
+   "nativeAimSurface": null
+  },
+  "hu_a_floor_smoke_ramp": {
+   "en": "A-site smoke to isolate the ramp exit",
+   "side": "CT",
+   "tags": [
+    "defense"
+   ],
+   "difficulty": "II",
+   "hintEn": "Stand on the marked origin, align with the aim guide and make a full primary throw.",
+   "nativeAimSurface": {
+    "x": -187.20765686035156,
+    "y": -1927.2841796875,
+    "z": -168
+   }
+  },
+  "hu_b_east_smoke_b_exit": {
+   "en": "Far B apartments smoke from east site",
+   "side": "CT",
+   "tags": [
+    "defense"
+   ],
+   "difficulty": "II",
+   "hintEn": "Stand on the marked origin, align with the aim guide and make a full primary throw.",
+   "nativeAimSurface": null
+  },
+  "hu_b_mid_smoke_b_apartments": {
+   "en": "Deep apartments smoke from B site",
+   "side": "CT",
+   "tags": [
+    "defense"
+   ],
+   "difficulty": "II",
+   "hintEn": "Stand on the marked origin, align with the aim guide and make a full primary throw.",
+   "nativeAimSurface": {
+    "x": -1642.8006591796875,
+    "y": 824,
+    "z": 93.24821472167969
+   }
+  },
+  "hu_b_west_smoke_bench": {
+   "en": "B bench smoke from the north side of B",
+   "side": "T",
+   "tags": [
+    "execute"
+   ],
+   "difficulty": "II",
+   "hintEn": "Stand on the marked origin, align with the aim guide and make a full primary throw.",
+   "nativeAimSurface": null
+  },
+  "hu_under_lower_connector": {
+   "en": "Lower connector smoke from mid",
+   "side": "T",
+   "tags": [
+    "execute"
+   ],
+   "difficulty": "II",
+   "hintEn": "Stand on the marked origin, align with the aim guide and make a full primary throw.",
+   "nativeAimSurface": {
+    "x": -727.9205322265625,
+    "y": -827.6376953125,
+    "z": -157.70736694335938
+   }
+  },
+  "hu_ramp_stairs": {
+   "en": "A stairs HE from ramp",
+   "side": "T",
+   "tags": [
+    "execute"
+   ],
+   "difficulty": "II",
+   "hintEn": "Stand on the marked origin, align with the aim guide and make a full primary throw.",
+   "nativeAimSurface": null
+  },
+  "hu_a_floor_he_ramp": {
+   "en": "Ramp exit HE from A site",
+   "side": "CT",
+   "tags": [
+    "defense"
+   ],
+   "difficulty": "II",
+   "hintEn": "Stand on the marked origin, align with the aim guide and make a full primary throw.",
+   "nativeAimSurface": {
+    "x": -182.22802734375,
+    "y": -1920.42529296875,
+    "z": -168
+   }
+  },
+  "hu_a_floor_he_jungle": {
+   "en": "Jungle HE from A site",
+   "side": "T",
+   "tags": [
+    "execute"
+   ],
+   "difficulty": "II",
+   "hintEn": "Stand on the marked origin, align with the aim guide and make a full primary throw.",
+   "nativeAimSurface": {
+    "x": -631.3387451171875,
+    "y": -1670.9288330078125,
+    "z": -176
+   }
+  },
+  "hu_b_east_he_b_exit": {
+   "en": "Far B apartments HE from site",
+   "side": "CT",
+   "tags": [
+    "defense"
+   ],
+   "difficulty": "II",
+   "hintEn": "Stand on the marked origin, align with the aim guide and make a full primary throw.",
+   "nativeAimSurface": {
+    "x": -2958.20849609375,
+    "y": 867.712646484375,
+    "z": 183.99996948242188
+   }
+  },
+  "hu_b_mid_he_b_apartments": {
+   "en": "Apartments corridor HE from B site",
+   "side": "CT",
+   "tags": [
+    "defense"
+   ],
+   "difficulty": "II",
+   "hintEn": "Stand on the marked origin, align with the aim guide and make a full primary throw.",
+   "nativeAimSurface": {
+    "x": -1607.27734375,
+    "y": 824,
+    "z": 90.41654968261719
+   }
+  },
+  "hu_b_bench_he_b_plant": {
+   "en": "Southeast B-site HE from the bench",
+   "side": "CT",
+   "tags": [
+    "retake"
+   ],
+   "difficulty": "II",
+   "hintEn": "Stand on the marked origin, align with the aim guide and make a full primary throw.",
+   "nativeAimSurface": {
+    "x": -2217.1669921875,
+    "y": 160.00001525878906,
+    "z": -107.94883728027344
+   }
+  }
+ },
+ "verification": {
+  "protocol": "upright-1",
+  "geometry": "E66CDF1AE6A976F6F6BA510A2ADDD04B25A4C1CFD811F51F1EF13F0954E6E350",
+  "lineups": {
+   "hu_ct22_connector": {
+    "method": "simulation",
+    "repeats": 2,
+    "recipeHash": "2eb92cae4521368a13cd1a98d90294ca0555aa1bb1fe3ac1b187abe1f1b6679b",
+    "geometry": "E66CDF1AE6A976F6F6BA510A2ADDD04B25A4C1CFD811F51F1EF13F0954E6E350",
+    "sessions": [
+     "hub-confirm7",
+     "hub-confirm8"
+    ],
+    "passSha256": [
+     "d8d6c34fa13332ba01fe96d78a2bb148257ec557319d700fe3d3c5d581fa3e4d",
+     "f89d948ee287955bd0677d8967ce093d1d2ed4678357c660027dcd108748b0c2"
+    ],
+    "errors": [
+     2.776,
+     2.776
+    ],
+    "spread": 0.0,
+    "ref": {
+     "p": {
+      "x": -1767.4703369140625,
+      "y": -1972.038818359375,
+      "z": -189.0244903564453
+     },
+     "v": {
+      "x": 359.8452453613281,
+      "y": 167.1118927001953,
+      "z": 546.0861206054688
+     },
+     "av": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "land": {
+      "x": -612.8637084960938,
+      "y": -1366.3411865234375,
+      "z": -165.96875
+     },
+     "grenadeType": 5
+    },
+    "replaySource": {
+     "kind": "native_full_primary_standing",
+     "precision": "full"
+    }
+   },
+   "hu_ct28_jungle": {
+    "method": "simulation",
+    "repeats": 2,
+    "recipeHash": "d28601a74d8f59904dcaeffab27e281b158c204bc56bad7ba4f033169ec83ccf",
+    "geometry": "E66CDF1AE6A976F6F6BA510A2ADDD04B25A4C1CFD811F51F1EF13F0954E6E350",
+    "sessions": [
+     "hub-confirm7",
+     "hub-confirm8"
+    ],
+    "passSha256": [
+     "d8d6c34fa13332ba01fe96d78a2bb148257ec557319d700fe3d3c5d581fa3e4d",
+     "f89d948ee287955bd0677d8967ce093d1d2ed4678357c660027dcd108748b0c2"
+    ],
+    "errors": [
+     25.063,
+     25.063
+    ],
+    "spread": 0.0,
+    "ref": {
+     "p": {
+      "x": -1768.0574951171875,
+      "y": -1793.9296875,
+      "z": -189.60104370117188
+     },
+     "v": {
+      "x": 335.0755920410156,
+      "y": 256.0910949707031,
+      "z": 527.0357666015625
+     },
+     "av": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "land": {
+      "x": -772.4744262695312,
+      "y": -1533.7318115234375,
+      "z": -165.96875
+     },
+     "grenadeType": 5
+    },
+    "replaySource": {
+     "kind": "native_full_primary_standing",
+     "precision": "full"
+    }
+   },
+   "hu_ct40_a_default_floor": {
+    "method": "simulation",
+    "repeats": 2,
+    "recipeHash": "6be590e0ed34b473e10f571b0cec0b4d16ff351679166d23768aa3d8c754dad9",
+    "geometry": "E66CDF1AE6A976F6F6BA510A2ADDD04B25A4C1CFD811F51F1EF13F0954E6E350",
+    "sessions": [
+     "hub-confirm7",
+     "hub-confirm8"
+    ],
+    "passSha256": [
+     "d8d6c34fa13332ba01fe96d78a2bb148257ec557319d700fe3d3c5d581fa3e4d",
+     "f89d948ee287955bd0677d8967ce093d1d2ed4678357c660027dcd108748b0c2"
+    ],
+    "errors": [
+     49.723,
+     49.723
+    ],
+    "spread": 0.0,
+    "ref": {
+     "p": {
+      "x": -1712.4295654296875,
+      "y": -1896.8759765625,
+      "z": -189.97129821777344
+     },
+     "v": {
+      "x": 319.3768615722656,
+      "y": -36.953369140625,
+      "z": 593.51318359375
+     },
+     "av": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "land": {
+      "x": -306.1703186035156,
+      "y": -2057.732177734375,
+      "z": -153.81112670898438
+     },
+     "grenadeType": 5
+    },
+    "replaySource": {
+     "kind": "native_full_primary_standing",
+     "precision": "full"
+    }
+   },
+   "hu_ct41_connector": {
+    "method": "simulation",
+    "repeats": 2,
+    "recipeHash": "97a545a2d1ca46d289db24fa7b89be322a3d28d7818d05ea7a7c0355c97898f4",
+    "geometry": "E66CDF1AE6A976F6F6BA510A2ADDD04B25A4C1CFD811F51F1EF13F0954E6E350",
+    "sessions": [
+     "hub-confirm7",
+     "hub-confirm8"
+    ],
+    "passSha256": [
+     "d8d6c34fa13332ba01fe96d78a2bb148257ec557319d700fe3d3c5d581fa3e4d",
+     "f89d948ee287955bd0677d8967ce093d1d2ed4678357c660027dcd108748b0c2"
+    ],
+    "errors": [
+     5.043,
+     5.043
+    ],
+    "spread": 0.0,
+    "ref": {
+     "p": {
+      "x": -1649.7569580078125,
+      "y": -1796.4520263671875,
+      "z": -189.4239044189453
+     },
+     "v": {
+      "x": 263.37762451171875,
+      "y": 149.67929077148438,
+      "z": 603.2025756835938
+     },
+     "av": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "land": {
+      "x": -611.2324829101562,
+      "y": -1373.8043212890625,
+      "z": -165.96875
+     },
+     "grenadeType": 5
+    },
+    "replaySource": {
+     "kind": "native_full_primary_standing",
+     "precision": "full"
+    }
+   },
+   "hu_ct42_jungle": {
+    "method": "simulation",
+    "repeats": 2,
+    "recipeHash": "3bb017a81350143c15241ba30340a0b9b806be1cfee3cad91d94415e06f72593",
+    "geometry": "E66CDF1AE6A976F6F6BA510A2ADDD04B25A4C1CFD811F51F1EF13F0954E6E350",
+    "sessions": [
+     "hub-confirm7",
+     "hub-confirm8"
+    ],
+    "passSha256": [
+     "d8d6c34fa13332ba01fe96d78a2bb148257ec557319d700fe3d3c5d581fa3e4d",
+     "f89d948ee287955bd0677d8967ce093d1d2ed4678357c660027dcd108748b0c2"
+    ],
+    "errors": [
+     27.492,
+     27.492
+    ],
+    "spread": 0.0,
+    "ref": {
+     "p": {
+      "x": -1650.38818359375,
+      "y": -1971.0069580078125,
+      "z": -189.7217559814453
+     },
+     "v": {
+      "x": 236.75027465820312,
+      "y": 210.64163208007812,
+      "z": 595.9902954101562
+     },
+     "av": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "land": {
+      "x": -757.2245483398438,
+      "y": -1531.73291015625,
+      "z": -165.96875
+     },
+     "grenadeType": 5
+    },
+    "replaySource": {
+     "kind": "native_full_primary_standing",
+     "precision": "full"
+    }
+   },
+   "hu_a_tetris_smoke_palace": {
+    "method": "simulation",
+    "repeats": 2,
+    "recipeHash": "be8d6f5f17691529e0b66751ae33b6f2a83cb776df24e99e6345b289a89ddf3b",
+    "geometry": "E66CDF1AE6A976F6F6BA510A2ADDD04B25A4C1CFD811F51F1EF13F0954E6E350",
+    "sessions": [
+     "hub-confirm7",
+     "hub-confirm8"
+    ],
+    "passSha256": [
+     "d8d6c34fa13332ba01fe96d78a2bb148257ec557319d700fe3d3c5d581fa3e4d",
+     "f89d948ee287955bd0677d8967ce093d1d2ed4678357c660027dcd108748b0c2"
+    ],
+    "errors": [
+     4.921,
+     4.921
+    ],
+    "spread": 0.0,
+    "ref": {
+     "p": {
+      "x": -30.48907470703125,
+      "y": -1421.138671875,
+      "z": -88.64846801757812
+     },
+     "v": {
+      "x": -0.8468860983848572,
+      "y": -131.10488891601562,
+      "z": 662.1448364257812
+     },
+     "av": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "land": {
+      "x": -34.78424072265625,
+      "y": -2086.2412109375,
+      "z": -36.96875
+     },
+     "grenadeType": 5
+    },
+    "replaySource": {
+     "kind": "native_full_primary_standing",
+     "precision": "full"
+    }
+   },
+   "hu_a_floor_smoke_ramp": {
+    "method": "simulation",
+    "repeats": 2,
+    "recipeHash": "93cb72d9323c980f438ae23b7fbfd4e2b5b62384922d0c528f6554a44dad9014",
+    "geometry": "E66CDF1AE6A976F6F6BA510A2ADDD04B25A4C1CFD811F51F1EF13F0954E6E350",
+    "sessions": [
+     "hub-confirm7",
+     "hub-confirm8"
+    ],
+    "passSha256": [
+     "d8d6c34fa13332ba01fe96d78a2bb148257ec557319d700fe3d3c5d581fa3e4d",
+     "f89d948ee287955bd0677d8967ce093d1d2ed4678357c660027dcd108748b0c2"
+    ],
+    "errors": [
+     8.944,
+     8.944
+    ],
+    "spread": 0.0,
+    "ref": {
+     "p": {
+      "x": -231.80520629882812,
+      "y": -1988.7125244140625,
+      "z": -111.97886657714844
+     },
+     "v": {
+      "x": 345.7177429199219,
+      "y": 476.19097900390625,
+      "z": -330.6756591796875
+     },
+     "av": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "land": {
+      "x": 14.609166145324707,
+      "y": -1649.300537109375,
+      "z": -165.96875
+     },
+     "grenadeType": 5
+    },
+    "replaySource": {
+     "kind": "native_full_primary_standing",
+     "precision": "full"
+    }
+   },
+   "hu_b_east_smoke_b_exit": {
+    "method": "simulation",
+    "repeats": 2,
+    "recipeHash": "e1a38c4162126d90a821fa7341cf64ee06ddb5e6c4c739e0ddb01885c8e866f8",
+    "geometry": "E66CDF1AE6A976F6F6BA510A2ADDD04B25A4C1CFD811F51F1EF13F0954E6E350",
+    "sessions": [
+     "hub-confirm7",
+     "hub-confirm8"
+    ],
+    "passSha256": [
+     "d8d6c34fa13332ba01fe96d78a2bb148257ec557319d700fe3d3c5d581fa3e4d",
+     "f89d948ee287955bd0677d8967ce093d1d2ed4678357c660027dcd108748b0c2"
+    ],
+    "errors": [
+     31.531,
+     31.531
+    ],
+    "spread": 0.0,
+    "ref": {
+     "p": {
+      "x": -1771.651123046875,
+      "y": 503.9466247558594,
+      "z": -87.42146301269531
+     },
+     "v": {
+      "x": -111.84337615966797,
+      "y": 39.935821533203125,
+      "z": 664.4706420898438
+     },
+     "av": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "land": {
+      "x": -2344.726806640625,
+      "y": 708.164306640625,
+      "z": -38.54960250854492
+     },
+     "grenadeType": 5
+    },
+    "replaySource": {
+     "kind": "native_full_primary_standing",
+     "precision": "full"
+    }
+   },
+   "hu_b_mid_smoke_b_apartments": {
+    "method": "simulation",
+    "repeats": 2,
+    "recipeHash": "556bf69a1d1502e7ca3cf8582d666be6d8ef1fa161e83737385b11f42f1d53f2",
+    "geometry": "E66CDF1AE6A976F6F6BA510A2ADDD04B25A4C1CFD811F51F1EF13F0954E6E350",
+    "sessions": [
+     "hub-confirm7",
+     "hub-confirm8"
+    ],
+    "passSha256": [
+     "d8d6c34fa13332ba01fe96d78a2bb148257ec557319d700fe3d3c5d581fa3e4d",
+     "f89d948ee287955bd0677d8967ce093d1d2ed4678357c660027dcd108748b0c2"
+    ],
+    "errors": [
+     7.435,
+     7.435
+    ],
+    "spread": 0.0,
+    "ref": {
+     "p": {
+      "x": -1898.2252197265625,
+      "y": 529.1298217773438,
+      "z": -94.82018280029297
+     },
+     "v": {
+      "x": 370.1839599609375,
+      "y": 427.3514099121094,
+      "z": 368.72698974609375
+     },
+     "av": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "land": {
+      "x": -1514.6241455078125,
+      "y": 783.9647827148438,
+      "z": -45.96875
+     },
+     "grenadeType": 5
+    },
+    "replaySource": {
+     "kind": "native_full_primary_standing",
+     "precision": "full"
+    }
+   },
+   "hu_b_west_smoke_bench": {
+    "method": "simulation",
+    "repeats": 2,
+    "recipeHash": "c98e609d5a71b24ab8d8f386a4ab6288bf1d8fcb0d9397b43db4bdc4fdd326ef",
+    "geometry": "E66CDF1AE6A976F6F6BA510A2ADDD04B25A4C1CFD811F51F1EF13F0954E6E350",
+    "sessions": [
+     "hub-confirm7",
+     "hub-confirm8"
+    ],
+    "passSha256": [
+     "d8d6c34fa13332ba01fe96d78a2bb148257ec557319d700fe3d3c5d581fa3e4d",
+     "f89d948ee287955bd0677d8967ce093d1d2ed4678357c660027dcd108748b0c2"
+    ],
+    "errors": [
+     0.672,
+     0.672
+    ],
+    "spread": 0.0,
+    "ref": {
+     "p": {
+      "x": -2329.98828125,
+      "y": 767.7022705078125,
+      "z": -47.401519775390625
+     },
+     "v": {
+      "x": -40.42829513549805,
+      "y": -102.84329986572266,
+      "z": 665.8932495117188
+     },
+     "av": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "land": {
+      "x": -2517.390380859375,
+      "y": 291.0935974121094,
+      "z": -165.96875
+     },
+     "grenadeType": 5
+    },
+    "replaySource": {
+     "kind": "native_full_primary_standing",
+     "precision": "full"
+    }
+   },
+   "hu_under_lower_connector": {
+    "method": "simulation",
+    "repeats": 2,
+    "recipeHash": "bec0504c251cd475567ce8d4ba1846845faae6e36ea7c9f8f349c361bffeeaa5",
+    "geometry": "E66CDF1AE6A976F6F6BA510A2ADDD04B25A4C1CFD811F51F1EF13F0954E6E350",
+    "sessions": [
+     "hub-confirm7",
+     "hub-confirm8"
+    ],
+    "passSha256": [
+     "d8d6c34fa13332ba01fe96d78a2bb148257ec557319d700fe3d3c5d581fa3e4d",
+     "f89d948ee287955bd0677d8967ce093d1d2ed4678357c660027dcd108748b0c2"
+    ],
+    "errors": [
+     5.405,
+     5.405
+    ],
+    "spread": 0.0,
+    "ref": {
+     "p": {
+      "x": -454.5829162597656,
+      "y": -462.7911682128906,
+      "z": -102.36661529541016
+     },
+     "v": {
+      "x": -404.27899169921875,
+      "y": -539.626953125,
+      "z": 31.40410614013672
+     },
+     "av": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "land": {
+      "x": -613.5252075195312,
+      "y": -892.9488525390625,
+      "z": -245.96875
+     },
+     "grenadeType": 5
+    },
+    "replaySource": {
+     "kind": "native_full_primary_standing",
+     "precision": "full"
+    }
+   },
+   "hu_ramp_stairs": {
+    "method": "manual",
+    "repeats": 2,
+    "recipeHash": "df3d4bf5d1dd38cde972a8b378bce924a3be8d61d43011537a9ec87c9220a572",
+    "geometry": "E66CDF1AE6A976F6F6BA510A2ADDD04B25A4C1CFD811F51F1EF13F0954E6E350",
+    "sessions": [
+     "hub-client1",
+     "hub-client2"
+    ],
+    "passSha256": [
+     "9266bee05d301c4faf311100203aa2613a7bb04389e73d46f951ae78c8c2c57a",
+     "d35fdb12e9ec95fca03b0d90df180989ba3cd80312c26f3dc01fae8702661c3c"
+    ],
+    "errors": [
+     28.1,
+     28.1
+    ],
+    "spread": 0.0,
+    "ref": {
+     "p": {
+      "x": 447.2609558105469,
+      "y": -1521.0159912109375,
+      "z": -174.91009521484375
+     },
+     "v": {
+      "x": -578.3077392578125,
+      "y": -41.55430603027344,
+      "z": 345.62750244140625
+     },
+     "av": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "land": {
+      "x": -492.49,
+      "y": -1588.53,
+      "z": -35.77
+     },
+     "grenadeType": 0
+    },
+    "replaySource": {
+     "kind": "engine_api",
+     "precision": "full"
+    },
+    "blastDamage": [
+     52,
+     54
+    ],
+    "healthLoss": [
+     52,
+     54
+    ],
+    "verifiedTeam": "T",
+    "aimInput": "stationary full primary, real client"
+   },
+   "hu_a_floor_he_ramp": {
+    "method": "manual",
+    "repeats": 2,
+    "recipeHash": "37aa42be1731df5a7724eb57ea5964fbb362da465d800228ca0de3bbc2b8eee4",
+    "geometry": "E66CDF1AE6A976F6F6BA510A2ADDD04B25A4C1CFD811F51F1EF13F0954E6E350",
+    "sessions": [
+     "hub-client1",
+     "hub-client2"
+    ],
+    "passSha256": [
+     "9266bee05d301c4faf311100203aa2613a7bb04389e73d46f951ae78c8c2c57a",
+     "d35fdb12e9ec95fca03b0d90df180989ba3cd80312c26f3dc01fae8702661c3c"
+    ],
+    "errors": [
+     21.615,
+     21.615
+    ],
+    "spread": 0.0,
+    "ref": {
+     "p": {
+      "x": -231.59982299804688,
+      "y": -1988.4295654296875,
+      "z": -111.3214111328125
+     },
+     "v": {
+      "x": 354.38250732421875,
+      "y": 488.1258239746094,
+      "z": -302.9376525878906
+     },
+     "av": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "land": {
+      "x": 6.93,
+      "y": -1659.85,
+      "z": -165.06
+     },
+     "grenadeType": 0
+    },
+    "replaySource": {
+     "kind": "engine_api",
+     "precision": "full"
+    },
+    "blastDamage": [
+     53,
+     55
+    ],
+    "healthLoss": [
+     54,
+     56
+    ],
+    "verifiedTeam": "CT",
+    "aimInput": "stationary full primary, real client"
+   },
+   "hu_a_floor_he_jungle": {
+    "method": "manual",
+    "repeats": 2,
+    "recipeHash": "28efda468ef828d2cd126f7dd3f48529463579fdb9f733bcab31a6406a5f76b4",
+    "geometry": "E66CDF1AE6A976F6F6BA510A2ADDD04B25A4C1CFD811F51F1EF13F0954E6E350",
+    "sessions": [
+     "hub-client1",
+     "hub-client2"
+    ],
+    "passSha256": [
+     "9266bee05d301c4faf311100203aa2613a7bb04389e73d46f951ae78c8c2c57a",
+     "d35fdb12e9ec95fca03b0d90df180989ba3cd80312c26f3dc01fae8702661c3c"
+    ],
+    "errors": [
+     22.119,
+     22.119
+    ],
+    "spread": 0.0,
+    "ref": {
+     "p": {
+      "x": -252.24363708496094,
+      "y": -1989.7044677734375,
+      "z": -103.8304443359375
+     },
+     "v": {
+      "x": -516.5286865234375,
+      "y": 434.3406677246094,
+      "z": 13.087750434875488
+     },
+     "av": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "land": {
+      "x": -748.83,
+      "y": -1572.13,
+      "z": -165.97
+     },
+     "grenadeType": 0
+    },
+    "replaySource": {
+     "kind": "engine_api",
+     "precision": "full"
+    },
+    "blastDamage": [
+     52,
+     53
+    ],
+    "healthLoss": [
+     53,
+     54
+    ],
+    "verifiedTeam": "T",
+    "aimInput": "stationary full primary, real client"
+   },
+   "hu_b_east_he_b_exit": {
+    "method": "manual",
+    "repeats": 2,
+    "recipeHash": "eade03b3fb92f11abc1a8f54d8f72d003499d5794c77ec84b7abcce54880c830",
+    "geometry": "E66CDF1AE6A976F6F6BA510A2ADDD04B25A4C1CFD811F51F1EF13F0954E6E350",
+    "sessions": [
+     "hub-client1",
+     "hub-client2"
+    ],
+    "passSha256": [
+     "9266bee05d301c4faf311100203aa2613a7bb04389e73d46f951ae78c8c2c57a",
+     "d35fdb12e9ec95fca03b0d90df180989ba3cd80312c26f3dc01fae8702661c3c"
+    ],
+    "errors": [
+     12.208,
+     12.208
+    ],
+    "spread": 0.0,
+    "ref": {
+     "p": {
+      "x": -1783.2269287109375,
+      "y": 507.36322021484375,
+      "z": -97.29348754882812
+     },
+     "v": {
+      "x": -600.1997680664062,
+      "y": 184.07366943359375,
+      "z": 247.9962615966797
+     },
+     "av": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "land": {
+      "x": -2321.85,
+      "y": 703.96,
+      "z": -38.36
+     },
+     "grenadeType": 0
+    },
+    "replaySource": {
+     "kind": "engine_api",
+     "precision": "full"
+    },
+    "blastDamage": [
+     51,
+     52
+    ],
+    "healthLoss": [
+     52,
+     53
+    ],
+    "verifiedTeam": "CT",
+    "aimInput": "stationary full primary, real client"
+   },
+   "hu_b_mid_he_b_apartments": {
+    "method": "manual",
+    "repeats": 2,
+    "recipeHash": "720ff9377409c981dcebebbe24b1f04ad7e9df4a8106b28ed556cb8dd02fe024",
+    "geometry": "E66CDF1AE6A976F6F6BA510A2ADDD04B25A4C1CFD811F51F1EF13F0954E6E350",
+    "sessions": [
+     "hub-client1",
+     "hub-client2"
+    ],
+    "passSha256": [
+     "9266bee05d301c4faf311100203aa2613a7bb04389e73d46f951ae78c8c2c57a",
+     "d35fdb12e9ec95fca03b0d90df180989ba3cd80312c26f3dc01fae8702661c3c"
+    ],
+    "errors": [
+     81.015,
+     81.015
+    ],
+    "spread": 0.0,
+    "ref": {
+     "p": {
+      "x": -1897.4573974609375,
+      "y": 528.7106323242188,
+      "z": -95.15545654296875
+     },
+     "v": {
+      "x": 402.5796813964844,
+      "y": 409.66632080078125,
+      "z": 354.58154296875
+     },
+     "av": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "land": {
+      "x": -1529.49,
+      "y": 813.58,
+      "z": 24.21
+     },
+     "grenadeType": 0
+    },
+    "replaySource": {
+     "kind": "engine_api",
+     "precision": "full"
+    },
+    "blastDamage": [
+     57,
+     56
+    ],
+    "healthLoss": [
+     58,
+     57
+    ],
+    "verifiedTeam": "CT",
+    "aimInput": "stationary full primary, real client"
+   },
+   "hu_b_bench_he_b_plant": {
+    "method": "manual",
+    "repeats": 2,
+    "recipeHash": "2ef970043e812f3c751debe98b30c7951b8776808e1310199b84076247d49e87",
+    "geometry": "E66CDF1AE6A976F6F6BA510A2ADDD04B25A4C1CFD811F51F1EF13F0954E6E350",
+    "sessions": [
+     "hub-client1",
+     "hub-client2"
+    ],
+    "passSha256": [
+     "9266bee05d301c4faf311100203aa2613a7bb04389e73d46f951ae78c8c2c57a",
+     "d35fdb12e9ec95fca03b0d90df180989ba3cd80312c26f3dc01fae8702661c3c"
+    ],
+    "errors": [
+     29.233,
+     29.233
+    ],
+    "spread": 0.0,
+    "ref": {
+     "p": {
+      "x": -2495.82275390625,
+      "y": 389.9511413574219,
+      "z": -101.40523529052734
+     },
+     "v": {
+      "x": 513.7308349609375,
+      "y": -423.9366760253906,
+      "z": 109.46843719482422
+     },
+     "av": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "land": {
+      "x": -2033.27,
+      "y": 315.83,
+      "z": -150.13
+     },
+     "grenadeType": 0
+    },
+    "replaySource": {
+     "kind": "engine_api",
+     "precision": "full"
+    },
+    "blastDamage": [
+     54,
+     55
+    ],
+    "healthLoss": [
+     54,
+     55
+    ],
+    "verifiedTeam": "CT",
+    "aimInput": "stationary full primary, real client"
+   }
+  }
+ },
+ "nativeOnly": [],
+ "spawnBindings": {
+  "hu_ct22_connector": {
+   "side": "CT",
+   "priority": 0,
+   "sourceId": 22,
+   "origin": {
+    "x": -1776.0,
+    "y": -1976.0,
+    "z": -240.0
+   },
+   "enabled": true
+  },
+  "hu_ct28_jungle": {
+   "side": "CT",
+   "priority": 0,
+   "sourceId": 28,
+   "origin": {
+    "x": -1776.0,
+    "y": -1800.0,
+    "z": -240.0
+   },
+   "enabled": true
+  },
+  "hu_ct40_a_default_floor": {
+   "side": "CT",
+   "priority": 0,
+   "sourceId": 40,
+   "origin": {
+    "x": -1720.0,
+    "y": -1896.0,
+    "z": -240.0
+   },
+   "enabled": true
+  },
+  "hu_ct41_connector": {
+   "side": "CT",
+   "priority": 0,
+   "sourceId": 41,
+   "origin": {
+    "x": -1656.0,
+    "y": -1800.0,
+    "z": -240.0
+   },
+   "enabled": true
+  },
+  "hu_ct42_jungle": {
+   "side": "CT",
+   "priority": 0,
+   "sourceId": 42,
+   "origin": {
+    "x": -1656.0,
+    "y": -1976.0,
+    "z": -240.0
+   },
+   "enabled": true
+  }
+ },
+ "sources": {
+  "type": "VSEM original angles and native throws. Starting places and tactical destinations may refer to licensed MIT data in the existing VSEM catalog and authored native map measurements.",
+  "baseCatalogSHA256": "420a5472e3f1c74123733e12042b32c537ceaef89ee81b5a193ea5915c42e5f7",
+  "logs": {
+   "runs/confirm7/server.log": "d8d6c34fa13332ba01fe96d78a2bb148257ec557319d700fe3d3c5d581fa3e4d",
+   "runs/confirm8/server.log": "f89d948ee287955bd0677d8967ce093d1d2ed4678357c660027dcd108748b0c2"
+  },
+  "clientQA": {
+   "vpkSHA256": "2899f62ae481a2ecd7d856412e722350356c4259df4c7fedac70d7bcb929d9a0",
+   "passSHA256": [
+    "9266bee05d301c4faf311100203aa2613a7bb04389e73d46f951ae78c8c2c57a",
+    "d35fdb12e9ec95fca03b0d90df180989ba3cd80312c26f3dc01fae8702661c3c"
+   ]
+  }
+ }
+}

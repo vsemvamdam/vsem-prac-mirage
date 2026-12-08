@@ -1,0 +1,1060 @@
+[
+ {
+  "id": "pro_mirage_103",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Top Mid · CT spawn 5",
+  "nameEn": "Top Mid · CT spawn 5",
+  "pos": {
+   "x": -1776.0,
+   "y": -1976.0,
+   "z": -263.96875
+  },
+  "ang": {
+   "pitch": -30.403976,
+   "yaw": 41.267731
+  },
+  "dest": {
+   "x": 255.96311950683594,
+   "y": -261.56573486328125,
+   "z": -165.49288940429688
+  },
+  "releasePoint": {
+   "x": -1776.0,
+   "y": -1976.0,
+   "z": -226.203125
+  },
+  "destination": "Top Mid",
+  "sourcePad": "ct5",
+  "source": {
+   "player": "mo0N",
+   "round": 4,
+   "event": "StarLadder StarSeries Fall 2026",
+   "url": "https://setpos.gg/mirage/top-mid/ct5"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 51
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 77
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 51
+  },
+  "recipeHash": "3ee58aa4ee0747ff8634c955188b7bebb62f8c684ead3908beab1a1e6b0fa7b5",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_mirage_32",
+  "side": "T",
+  "type": "smoke",
+  "name": "Window · T spawn 1",
+  "nameEn": "Window · T spawn 1",
+  "pos": {
+   "x": 1296.0,
+   "y": -352.0,
+   "z": -167.96875
+  },
+  "ang": {
+   "pitch": -41.58017,
+   "yaw": -173.47171
+  },
+  "dest": {
+   "x": -1205.44091796875,
+   "y": -651.4668579101562,
+   "z": -165.96875
+  },
+  "releasePoint": {
+   "x": 1293.8544921875,
+   "y": -352.24627685546875,
+   "z": -143.1875
+  },
+  "destination": "Window",
+  "sourcePad": "t1",
+  "source": {
+   "player": "iM",
+   "round": 12,
+   "event": "BLAST Open Porto 2026",
+   "url": "https://setpos.gg/mirage/window/t1"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 7
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 19
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w"
+    ],
+    "ms": 67
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 67
+   }
+  ],
+  "technique": "W-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 7
+  },
+  "recipeHash": "ac77d88b2725c7168e558506496ac5dfb84b126a44236a866cded2f76aad06f6",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_mirage_33",
+  "side": "T",
+  "type": "smoke",
+  "name": "Catwalk · T spawn 1",
+  "nameEn": "Catwalk · T spawn 1",
+  "pos": {
+   "x": 1296.0,
+   "y": -352.0,
+   "z": -167.96875
+  },
+  "ang": {
+   "pitch": -54.423866,
+   "yaw": -175.435516
+  },
+  "dest": {
+   "x": -8.748570442199707,
+   "y": -459.9812316894531,
+   "z": -173.96875
+  },
+  "releasePoint": {
+   "x": 1296.0,
+   "y": -352.0,
+   "z": -167.96875
+  },
+  "destination": "Catwalk",
+  "sourcePad": "t1",
+  "source": {
+   "player": "slaxz-",
+   "round": 14,
+   "event": "BLAST Open Porto 2026",
+   "url": "https://setpos.gg/mirage/catwalk/t1"
+  },
+  "timeline": [
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 0
+   }
+  ],
+  "technique": "Standing throw",
+  "jump": false,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false
+  },
+  "recipeHash": "1cdb494a2018f06716ff70d35717197ebf630e840ef3f3a14a730450bf946883",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_mirage_174",
+  "side": "T",
+  "type": "smoke",
+  "name": "Window · T spawn 1",
+  "nameEn": "Window · T spawn 1",
+  "pos": {
+   "x": 1296.0,
+   "y": -352.0,
+   "z": -167.96875
+  },
+  "ang": {
+   "pitch": -42.018921,
+   "yaw": -171.71048
+  },
+  "dest": {
+   "x": -1094.364990234375,
+   "y": -699.6400146484375,
+   "z": -85.96875
+  },
+  "releasePoint": {
+   "x": 1291.8111572265625,
+   "y": -352.611083984375,
+   "z": -134.359375
+  },
+  "destination": "Window",
+  "sourcePad": "t1",
+  "source": {
+   "player": "bibu",
+   "round": 6,
+   "event": "ROG JOURNEY Autumn 2026",
+   "url": "https://setpos.gg/mirage/window/t1"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 27
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w"
+    ],
+    "ms": 52
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 64
+   }
+  ],
+  "technique": "W-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 27
+  },
+  "recipeHash": "e6817139e3484e72d088b89290e61f03cb70735add65204d7ae655ec40e77b37",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_mirage_22",
+  "side": "T",
+  "type": "smoke",
+  "name": "Window · T spawn 10",
+  "nameEn": "Window · T spawn 10",
+  "pos": {
+   "x": 1296.0,
+   "y": 32.0,
+   "z": -167.96875
+  },
+  "ang": {
+   "pitch": -29.897919,
+   "yaw": -165.803955
+  },
+  "dest": {
+   "x": -1257.3941650390625,
+   "y": -623.4370727539062,
+   "z": -165.96875
+  },
+  "releasePoint": {
+   "x": 1292.2216796875,
+   "y": 31.04404640197754,
+   "z": -134.40625
+  },
+  "destination": "Window",
+  "sourcePad": "t10",
+  "source": {
+   "player": "bsover",
+   "round": 7,
+   "event": "Stake Pulse Beat II",
+   "url": "https://setpos.gg/mirage/window/t10"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 3
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 30
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 93
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 119
+   }
+  ],
+  "technique": "W-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "move": "forward",
+   "moveMs": 0,
+   "jumpLeadMs": 30
+  },
+  "recipeHash": "cc4a6563578489eef828ee397c8ce31702da2c9c1503ec8ca896e474ed366336",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_mirage_23",
+  "side": "T",
+  "type": "smoke",
+  "name": "Catwalk · T spawn 10",
+  "nameEn": "Catwalk · T spawn 10",
+  "pos": {
+   "x": 1296.0,
+   "y": 32.0,
+   "z": -167.96875
+  },
+  "ang": {
+   "pitch": -51.518326,
+   "yaw": -161.210297
+  },
+  "dest": {
+   "x": -5.912896156311035,
+   "y": -439.7411193847656,
+   "z": -174.06875610351562
+  },
+  "releasePoint": {
+   "x": 1296.0,
+   "y": 32.0,
+   "z": -167.96875
+  },
+  "destination": "Catwalk",
+  "sourcePad": "t10",
+  "source": {
+   "player": "try",
+   "round": 10,
+   "event": "BLAST Open Porto 2026",
+   "url": "https://setpos.gg/mirage/catwalk/t10"
+  },
+  "timeline": [
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 0
+   }
+  ],
+  "technique": "Standing throw",
+  "jump": false,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false
+  },
+  "recipeHash": "ed2a1f97cd6f214d0b07eb242753350d74c23a45b43136fb0ec70c7cec7cf76c",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_mirage_31",
+  "side": "T",
+  "type": "smoke",
+  "name": "Top of Mid · T spawn 2",
+  "nameEn": "Top of Mid · T spawn 2",
+  "pos": {
+   "x": 1216.0,
+   "y": -307.0,
+   "z": -164.814819
+  },
+  "ang": {
+   "pitch": -49.618713,
+   "yaw": -172.229584
+  },
+  "dest": {
+   "x": 185.563232421875,
+   "y": -452.76812744140625,
+   "z": -166.06759643554688
+  },
+  "releasePoint": {
+   "x": 1216.0,
+   "y": -307.0,
+   "z": -121.453125
+  },
+  "destination": "Top of Mid",
+  "sourcePad": "t2",
+  "source": {
+   "player": "Kollo",
+   "round": 18,
+   "event": "Elisa BreakOut Series 2",
+   "url": "https://setpos.gg/mirage/t2"
+  },
+  "timeline": [
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 0
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 3
+   },
+   {
+    "kind": "mouse-release",
+    "button": "right",
+    "keys": [],
+    "ms": 3
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 84
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "both",
+   "crouch": false,
+   "jumpLeadMs": 0
+  },
+  "recipeHash": "5035f5dcea6fc860d718e4de76207bea76eb198839523a991b2fe9978dbfc500",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_mirage_29",
+  "side": "T",
+  "type": "smoke",
+  "name": "Window · T spawn 4",
+  "nameEn": "Window · T spawn 4",
+  "pos": {
+   "x": 1216.0,
+   "y": -211.0,
+   "z": -163.96875
+  },
+  "ang": {
+   "pitch": -45.834961,
+   "yaw": -170.247223
+  },
+  "dest": {
+   "x": -1216.117431640625,
+   "y": -650.4016723632812,
+   "z": -165.96875
+  },
+  "releasePoint": {
+   "x": 1210.9727783203125,
+   "y": -211.86297607421875,
+   "z": -124.34375
+  },
+  "destination": "Window",
+  "sourcePad": "t4",
+  "source": {
+   "player": "Spinx",
+   "round": 28,
+   "event": "StarLadder StarSeries Fall 2026",
+   "url": "https://setpos.gg/mirage/window/t4"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 70
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w"
+    ],
+    "ms": 168
+   }
+  ],
+  "technique": "W-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 70
+  },
+  "recipeHash": "4c419cbc187c07f7ec995ef46f0be6c685e66507c02c3eaa64cf35f466c3b8d3",
+  "sourceDifficulty": "simple",
+  "relatedRecipe": "vb56dad48"
+ },
+ {
+  "id": "pro_mirage_30",
+  "side": "T",
+  "type": "smoke",
+  "name": "Catwalk · T spawn 4",
+  "nameEn": "Catwalk · T spawn 4",
+  "pos": {
+   "x": 1216.0,
+   "y": -211.0,
+   "z": -163.96875
+  },
+  "ang": {
+   "pitch": -56.864891,
+   "yaw": -167.590942
+  },
+  "dest": {
+   "x": -10.362343788146973,
+   "y": -490.8074951171875,
+   "z": -175.54241943359375
+  },
+  "releasePoint": {
+   "x": 1216.0,
+   "y": -211.0,
+   "z": -163.96875
+  },
+  "destination": "Catwalk",
+  "sourcePad": "t4",
+  "source": {
+   "player": "biguzera",
+   "round": 8,
+   "event": "BLAST Open Porto 2026",
+   "url": "https://setpos.gg/mirage/catwalk/t4"
+  },
+  "timeline": [
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 0
+   }
+  ],
+  "technique": "Standing throw",
+  "jump": false,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false
+  },
+  "recipeHash": "3fef85246567b6a50c0083a1508b61e74fc8f6093ebfbb6be17ee892550d72c2",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_mirage_28",
+  "side": "T",
+  "type": "smoke",
+  "name": "Catwalk · T spawn 6",
+  "nameEn": "Catwalk · T spawn 6",
+  "pos": {
+   "x": 1216.0,
+   "y": -115.0,
+   "z": -163.96875
+  },
+  "ang": {
+   "pitch": -56.649971,
+   "yaw": -165.611694
+  },
+  "dest": {
+   "x": -11.242913246154785,
+   "y": -453.15142822265625,
+   "z": -175.48529052734375
+  },
+  "releasePoint": {
+   "x": 1216.0,
+   "y": -115.0,
+   "z": -163.96875
+  },
+  "destination": "Catwalk",
+  "sourcePad": "t6",
+  "source": {
+   "player": "Rainwaker",
+   "round": 16,
+   "event": "Radio Popular Roman Imperium Cup VIII",
+   "url": "https://setpos.gg/mirage/catwalk/t6"
+  },
+  "timeline": [
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 0
+   }
+  ],
+  "technique": "Standing throw",
+  "jump": false,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false
+  },
+  "recipeHash": "ec681dd06d5aee15a6aeec06fd73ea4908a0cce21710fd3c4037e79c97e4f206",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_mirage_131",
+  "side": "T",
+  "type": "smoke",
+  "name": "Window · T spawn 6",
+  "nameEn": "Window · T spawn 6",
+  "pos": {
+   "x": 1216.0,
+   "y": -115.0,
+   "z": -163.96875
+  },
+  "ang": {
+   "pitch": -44.030457,
+   "yaw": -167.795563
+  },
+  "dest": {
+   "x": -1222.6707763671875,
+   "y": -661.0838623046875,
+   "z": -165.96875
+  },
+  "releasePoint": {
+   "x": 1212.91064453125,
+   "y": -115.666748046875,
+   "z": -135.609375
+  },
+  "destination": "Window",
+  "sourcePad": "t6",
+  "source": {
+   "player": "try",
+   "round": 9,
+   "event": "BLAST Open Porto 2026",
+   "url": "https://setpos.gg/mirage/window/t6"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "shift",
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w",
+     "shift",
+     "jump"
+    ],
+    "ms": 2
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 2
+   }
+  ],
+  "technique": "Walking jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "move": "forward",
+   "moveMs": 0,
+   "jumpLeadMs": 2
+  },
+  "recipeHash": "99e8c2592d548d058ca508d73f1ce5fc8771cd123c4c8ee41a5e28054b9d61ae",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_mirage_175",
+  "side": "T",
+  "type": "smoke",
+  "name": "Window · T spawn 6",
+  "nameEn": "Window · T spawn 6",
+  "pos": {
+   "x": 1216.0,
+   "y": -115.0,
+   "z": -163.96875
+  },
+  "ang": {
+   "pitch": -43.998535,
+   "yaw": -165.773392
+  },
+  "dest": {
+   "x": -1094.235595703125,
+   "y": -699.2883911132812,
+   "z": -85.96875
+  },
+  "releasePoint": {
+   "x": 1213.075439453125,
+   "y": -115.740234375,
+   "z": -137.90625
+  },
+  "destination": "Window",
+  "sourcePad": "t6",
+  "source": {
+   "player": "bibu",
+   "round": 6,
+   "event": "Stake Pulse Beat III",
+   "url": "https://setpos.gg/mirage/window/t6"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 8
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 58
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 71
+   }
+  ],
+  "technique": "W-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 8
+  },
+  "recipeHash": "60f78df5819cccb01acda6cb6bec92aa78c3f1c1e7775768b74484f1729ab726",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_mirage_25",
+  "side": "T",
+  "type": "smoke",
+  "name": "Catwalk · T spawn 8",
+  "nameEn": "Catwalk · T spawn 8",
+  "pos": {
+   "x": 1216.0,
+   "y": -16.0,
+   "z": -163.96875
+  },
+  "ang": {
+   "pitch": -57.257309,
+   "yaw": -158.486023
+  },
+  "dest": {
+   "x": 65.19474792480469,
+   "y": -490.5395812988281,
+   "z": -178.3604736328125
+  },
+  "releasePoint": {
+   "x": 1216.0,
+   "y": -16.0,
+   "z": -163.96875
+  },
+  "destination": "Catwalk",
+  "sourcePad": "t8",
+  "source": {
+   "player": "Leakz",
+   "round": 17,
+   "event": "Stake Pulse Beat II",
+   "url": "https://setpos.gg/mirage/catwalk/t8"
+  },
+  "timeline": [
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 0
+   }
+  ],
+  "technique": "Standing throw",
+  "jump": false,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false
+  },
+  "recipeHash": "e20a79cf098adbb352d95c1291ebd022c337ec4d71399ed0109f542e02b84efc",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_mirage_67",
+  "side": "T",
+  "type": "smoke",
+  "name": "Window · T spawn 8",
+  "nameEn": "Window · T spawn 8",
+  "pos": {
+   "x": 1216.0,
+   "y": -16.0,
+   "z": -163.96875
+  },
+  "ang": {
+   "pitch": -43.394958,
+   "yaw": -165.804291
+  },
+  "dest": {
+   "x": -1218.0350341796875,
+   "y": -657.900146484375,
+   "z": -165.96875
+  },
+  "releasePoint": {
+   "x": 1211.369140625,
+   "y": -17.17205810546875,
+   "z": -119.828125
+  },
+  "destination": "Window",
+  "sourcePad": "t8",
+  "source": {
+   "player": "Rainwaker",
+   "round": 11,
+   "event": "Logitech G Play Connect 2026",
+   "url": "https://setpos.gg/mirage/window/t8"
+  },
+  "timeline": [
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 0
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 18
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 56
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 122
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 132
+   }
+  ],
+  "technique": "W-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 0
+  },
+  "recipeHash": "a2703e322ff59828cb6d0341bb2dc93a83905569cb7e1b7efaeb9757a9569b8a",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_mirage_155",
+  "side": "T",
+  "type": "smoke",
+  "name": "Catwalk · T spawn 9",
+  "nameEn": "Catwalk · T spawn 9",
+  "pos": {
+   "x": 1136.0,
+   "y": 32.0,
+   "z": -164.788452
+  },
+  "ang": {
+   "pitch": -55.337791,
+   "yaw": -154.465714
+  },
+  "dest": {
+   "x": -33.12377166748047,
+   "y": -487.725830078125,
+   "z": -165.96875
+  },
+  "releasePoint": {
+   "x": 1132.3673095703125,
+   "y": 30.266324996948242,
+   "z": -131.046875
+  },
+  "destination": "Catwalk",
+  "sourcePad": "t9",
+  "source": {
+   "player": "NaYz",
+   "round": 20,
+   "event": "Tipsport Open Cup 2",
+   "url": "https://setpos.gg/mirage/catwalk/t9"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "right",
+    "keys": [],
+    "ms": 43
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 50
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 104
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 127
+   }
+  ],
+  "technique": "W-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "both",
+   "crouch": false,
+   "move": "forward",
+   "moveMs": 0,
+   "jumpLeadMs": 50
+  },
+  "recipeHash": "ae7b5b739862373ddfd45604ccd74487ee699f932a17eb5023461401152f256e",
+  "sourceDifficulty": "simple"
+ }
+]
